@@ -1,21 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="custom-epg" date="20261221002948 +0000">
+<tv generator-info-name="custom-epg" date="20261221104620 +0000">
   <channel id="cl#a-e-mundo">
     <display-name>A&amp;E</display-name>
   </channel>
-  <channel id="cl#al-jazeera">
-    <display-name>Al Jazeera</display-name>
+  <channel id="ZonaLatina.cl@SD">
+    <display-name>Zona Latina</display-name>
+    <icon src="https://i.imgur.com/lMyZZtk.png"/>
   </channel>
-  <channel id="AMCLatinAmerica.us@SD">
-    <display-name>AMC</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"/>
+  <channel id="WarnerChannel.us@Panregional">
+    <display-name>Warner Channel</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png"/>
   </channel>
-  <channel id="cl#animal-planet">
-    <display-name>Animal Planet</display-name>
-  </channel>
-  <channel id="AmericaSports.ar@SD">
-    <display-name>América Sports</display-name>
-    <icon src="https://i.imgur.com/GOQ9zOI.png"/>
+  <channel id="ViaX.cl@SD">
+    <display-name>Vía X</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d3/VIAX-oficial.png"/>
   </channel>
   <channel id="cl#vh1-mega-hits">
     <display-name>VH1 Mega Hits</display-name>
@@ -636,17 +634,19 @@
   <channel id="cl#animal-planet-hd">
     <display-name>Animal Planet HD</display-name>
   </channel>
-  <channel id="ZonaLatina.cl@SD">
-    <display-name>Zona Latina</display-name>
-    <icon src="https://i.imgur.com/lMyZZtk.png"/>
+  <channel id="cl#animal-planet">
+    <display-name>Animal Planet</display-name>
   </channel>
-  <channel id="WarnerChannel.us@Panregional">
-    <display-name>Warner Channel</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png"/>
+  <channel id="AmericaSports.ar@SD">
+    <display-name>América Sports</display-name>
+    <icon src="https://i.imgur.com/GOQ9zOI.png"/>
   </channel>
-  <channel id="ViaX.cl@SD">
-    <display-name>Vía X</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d3/VIAX-oficial.png"/>
+  <channel id="AMCLatinAmerica.us@SD">
+    <display-name>AMC</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"/>
+  </channel>
+  <channel id="cl#al-jazeera">
+    <display-name>Al Jazeera</display-name>
   </channel>
   <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="13C.cl@SD">
     <title lang="es">Recomiendo Chile</title>
@@ -2697,14 +2697,14 @@
     <title lang="en">Romántica</title>
     <image>https://cdn.mitvstatic.com/programs/cl_la-idea-de-ti-2024_l_m.jpg</image>
   </programme>
-  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="AMCLatinAmerica.us@SD">
+  <programme start="20261223050000 +0000" stop="20261223070000 +0000" channel="AMCLatinAmerica.us@SD">
     <title lang="es">El vengador del futuro</title>
     <title lang="en">Total Recall</title>
     <category lang="es">Acción</category>
     <rating><value>6.3</value></rating>
     <image>https://cdn.mitvstatic.com/programs/cl_el-vengador-del-futuro-2012_l_m.jpg</image>
   </programme>
-  <programme start="20261223050000 +0000" stop="20261223070000 +0000" channel="AMCLatinAmerica.us@SD">
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="AMCLatinAmerica.us@SD">
     <title lang="es">El vengador del futuro</title>
     <title lang="en">Total Recall</title>
     <category lang="es">Acción</category>
@@ -17819,7 +17819,7 @@
     <episode-num system="onscreen">S06E08</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_veterinarios-de-texas-s06e08-la-guarderia-de-papa_l_m.jpg</image>
   </programme>
-  <programme start="20261222052200 +0000" stop="20261222062200 +0000" channel="cl#animal-planet">
+  <programme start="20261222052200 +0000" stop="20261222061000 +0000" channel="cl#animal-planet">
     <title lang="es">Dra. Dee: veterinaria de Alaska</title>
     <sub-title lang="es">No te metas con mamá</sub-title>
     <category lang="es">Serie</category>
@@ -17827,7 +17827,7 @@
     <episode-num system="onscreen">S01E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_dra-dee-veterinaria-de-alaska-s01e05-no-te-metas-con-mama_l_m.jpg</image>
   </programme>
-  <programme start="20261222052200 +0000" stop="20261222061000 +0000" channel="cl#animal-planet">
+  <programme start="20261222052200 +0000" stop="20261222062200 +0000" channel="cl#animal-planet">
     <title lang="es">Dra. Dee: veterinaria de Alaska</title>
     <sub-title lang="es">No te metas con mamá</sub-title>
     <category lang="es">Serie</category>
@@ -19229,8 +19229,8 @@
   </programme>
   <programme start="20261222184500 +0000" stop="20261222200000 +0000" channel="cl#antena-3">
     <title lang="es">Pasapalabra</title>
-    <title lang="en">Reality Show</title>
-    <category lang="es">Reality Show</category>
+    <title lang="en">Entretenimientos</title>
+    <category lang="es">Entretenimientos</category>
     <image>https://cdn.mitvstatic.com/programs/cl_pasapalabra_l_m.jpg</image>
   </programme>
   <programme start="20261222200000 +0000" stop="20261222204500 +0000" channel="cl#antena-3">
@@ -19258,8 +19258,8 @@
   </programme>
   <programme start="20261223003000 +0000" stop="20261223013000 +0000" channel="cl#antena-3">
     <title lang="es">Pasapalabra</title>
-    <title lang="en">Reality Show</title>
-    <category lang="es">Reality Show</category>
+    <title lang="en">Entretenimientos</title>
+    <category lang="es">Entretenimientos</category>
     <image>https://cdn.mitvstatic.com/programs/cl_pasapalabra_l_m.jpg</image>
   </programme>
   <programme start="20261223013000 +0000" stop="20261223021500 +0000" channel="cl#antena-3">
@@ -19324,8 +19324,8 @@
   </programme>
   <programme start="20261223184500 +0000" stop="20261223200000 +0000" channel="cl#antena-3">
     <title lang="es">Pasapalabra</title>
-    <title lang="en">Reality Show</title>
-    <category lang="es">Reality Show</category>
+    <title lang="en">Entretenimientos</title>
+    <category lang="es">Entretenimientos</category>
     <image>https://cdn.mitvstatic.com/programs/cl_pasapalabra_l_m.jpg</image>
   </programme>
   <programme start="20261223200000 +0000" stop="20261223204500 +0000" channel="cl#antena-3">
@@ -19353,8 +19353,8 @@
   </programme>
   <programme start="20261224003000 +0000" stop="20261224013000 +0000" channel="cl#antena-3">
     <title lang="es">Pasapalabra</title>
-    <title lang="en">Reality Show</title>
-    <category lang="es">Reality Show</category>
+    <title lang="en">Entretenimientos</title>
+    <category lang="es">Entretenimientos</category>
     <image>https://cdn.mitvstatic.com/programs/cl_pasapalabra_l_m.jpg</image>
   </programme>
   <programme start="20261224013000 +0000" stop="20261224021500 +0000" channel="cl#antena-3">
@@ -33925,7 +33925,7 @@
   </programme>
   <programme start="20261223214000 +0000" stop="20261223223000 +0000" channel="cl#discovery-hd-charvz">
     <title lang="es">Supervivencia al desnudo</title>
-    <sub-title lang="es">Colombia: Marie y Olivier</sub-title>
+    <sub-title lang="es">La maldición de la selva</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
@@ -41027,7 +41027,7 @@
   </programme>
   <programme start="20261221172700 +0000" stop="20261221175900 +0000" channel="cl#disney-channel">
     <title lang="es">Los hechiceros más allá de Waverly Place</title>
-    <sub-title lang="es">¡Abraca-desastre!</sub-title>
+    <sub-title lang="es">Varita en acción</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.13.0/1</episode-num>
     <episode-num system="onscreen">S01E14</episode-num>
@@ -42395,7 +42395,7 @@
   </programme>
   <programme start="20261221172700 +0000" stop="20261221175900 +0000" channel="cl#disney-hd">
     <title lang="es">Los hechiceros más allá de Waverly Place</title>
-    <sub-title lang="es">¡Abraca-desastre!</sub-title>
+    <sub-title lang="es">Varita en acción</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.13.0/1</episode-num>
     <episode-num system="onscreen">S01E14</episode-num>
@@ -44315,7 +44315,7 @@
   </programme>
   <programme start="20261222163300 +0000" stop="20261222165900 +0000" channel="cl#disney-jr">
     <title lang="es">Los magicampistas</title>
-    <sub-title lang="es">Darly&apos;s Messy Magical Map / Pixsqueaks</sub-title>
+    <sub-title lang="es">La trollamanda y las calabazas moradas / A buscar criaturas</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <episode-num system="onscreen">S01E06</episode-num>
@@ -57010,7 +57010,7 @@
   </programme>
   <programme start="20261221174500 +0000" stop="20261221181000 +0000" channel="cl#nick-jr">
     <title lang="es">Rubble y equipo</title>
-    <sub-title lang="es">¡El equipo construye una pista de baile!</sub-title>
+    <sub-title lang="es">¡El equipo construye una biblioteca tetería!</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.17.0/1</episode-num>
     <episode-num system="onscreen">S01E18</episode-num>
@@ -57154,7 +57154,7 @@
   </programme>
   <programme start="20261222002000 +0000" stop="20261222003000 +0000" channel="cl#nick-jr">
     <title lang="es">Rubble y equipo</title>
-    <sub-title lang="es">¡El equipo construye un salón de juegos!</sub-title>
+    <sub-title lang="es">¡El equipo construye un parque acuático! / ¡El equipo construye un salón de juegos!</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.13.0/1</episode-num>
     <episode-num system="onscreen">S01E14</episode-num>
@@ -57241,7 +57241,7 @@
   </programme>
   <programme start="20261222042500 +0000" stop="20261222044500 +0000" channel="cl#nick-jr">
     <title lang="es">Barbapapá</title>
-    <sub-title lang="es">Sueños e ilusiones</sub-title>
+    <sub-title lang="es">Aprendiendo a soñar</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <episode-num system="onscreen">S02E04</episode-num>
@@ -57265,7 +57265,7 @@
   </programme>
   <programme start="20261222053000 +0000" stop="20261222055500 +0000" channel="cl#nick-jr">
     <title lang="es">Barbapapá</title>
-    <sub-title lang="es">Barbapapás de las cavernas</sub-title>
+    <sub-title lang="es">Los pequeños monstruos</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.11.0/1</episode-num>
     <episode-num system="onscreen">S01E12</episode-num>
@@ -57289,7 +57289,7 @@
   </programme>
   <programme start="20261222061500 +0000" stop="20261222064000 +0000" channel="cl#nick-jr">
     <title lang="es">Rubble y equipo</title>
-    <sub-title lang="es">¡El equipo construye una pista de baile!</sub-title>
+    <sub-title lang="es">¡El equipo construye una biblioteca tetería!</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.17.0/1</episode-num>
     <episode-num system="onscreen">S01E18</episode-num>
@@ -57673,7 +57673,7 @@
   </programme>
   <programme start="20261223002000 +0000" stop="20261223003000 +0000" channel="cl#nick-jr">
     <title lang="es">Rubble y equipo</title>
-    <sub-title lang="es">¡El equipo construye un salón de juegos!</sub-title>
+    <sub-title lang="es">¡El equipo construye un parque acuático! / ¡El equipo construye un salón de juegos!</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.13.0/1</episode-num>
     <episode-num system="onscreen">S01E14</episode-num>
@@ -58209,7 +58209,7 @@
   </programme>
   <programme start="20261224002000 +0000" stop="20261224003000 +0000" channel="cl#nick-jr">
     <title lang="es">Rubble y equipo</title>
-    <sub-title lang="es">El equipo construye una escuela</sub-title>
+    <sub-title lang="es">El equipo construye una escuela / El equipo construye un canal de agua</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.14.0/1</episode-num>
     <episode-num system="onscreen">S01E15</episode-num>
@@ -62387,7 +62387,7 @@
   </programme>
   <programme start="20261221130000 +0000" stop="20261221130100 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Soy naaa-da sin ti</sub-title>
+    <sub-title lang="es">Photosynthesis in Our Schools</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.21.0/1</episode-num>
     <episode-num system="onscreen">S01E22</episode-num>
@@ -62395,7 +62395,7 @@
   </programme>
   <programme start="20261221130100 +0000" stop="20261221130300 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Secret Military Organization Recruiting Promo</sub-title>
+    <sub-title lang="es">Completely Powerful Guy 3</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.22.0/1</episode-num>
     <episode-num system="onscreen">S01E23</episode-num>
@@ -62403,7 +62403,7 @@
   </programme>
   <programme start="20261221130300 +0000" stop="20261221130800 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Secret Military Organization Babies</sub-title>
+    <sub-title lang="es">Haven&apos;t Seen You in Years</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.14.0/1</episode-num>
     <episode-num system="onscreen">S01E15</episode-num>
@@ -62411,7 +62411,7 @@
   </programme>
   <programme start="20261221130800 +0000" stop="20261221130900 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Buddy&apos;s 594 Uses for Bread</sub-title>
+    <sub-title lang="es">Penelope&apos;s Basket</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.13.0/1</episode-num>
     <episode-num system="onscreen">S01E14</episode-num>
@@ -62419,7 +62419,7 @@
   </programme>
   <programme start="20261221130900 +0000" stop="20261221131400 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Advertisement for Money</sub-title>
+    <sub-title lang="es">How They Got Their Names, Farmer John</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
@@ -62459,7 +62459,7 @@
   </programme>
   <programme start="20261221132800 +0000" stop="20261221132900 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Soy naaa-da sin ti</sub-title>
+    <sub-title lang="es">Photosynthesis in Our Schools</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.21.0/1</episode-num>
     <episode-num system="onscreen">S01E22</episode-num>
@@ -62467,7 +62467,7 @@
   </programme>
   <programme start="20261221132900 +0000" stop="20261221133200 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Soy naaa-da sin ti</sub-title>
+    <sub-title lang="es">Photosynthesis in Our Schools</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.21.0/1</episode-num>
     <episode-num system="onscreen">S01E22</episode-num>
@@ -62523,7 +62523,7 @@
   </programme>
   <programme start="20261221144000 +0000" stop="20261221145200 +0000" channel="cl#tooncast">
     <title lang="es">Los pequeños Looney Tunes</title>
-    <sub-title lang="es">Let Them Make Cake</sub-title>
+    <sub-title lang="es">Cereal Boxing</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.25.0/1</episode-num>
     <episode-num system="onscreen">S01E26</episode-num>
@@ -62531,7 +62531,7 @@
   </programme>
   <programme start="20261221145200 +0000" stop="20261221150200 +0000" channel="cl#tooncast">
     <title lang="es">Los pequeños Looney Tunes</title>
-    <sub-title lang="es">Let Them Make Cake</sub-title>
+    <sub-title lang="es">Cereal Boxing</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.25.0/1</episode-num>
     <episode-num system="onscreen">S01E26</episode-num>
@@ -62871,7 +62871,7 @@
   </programme>
   <programme start="20261222010200 +0000" stop="20261222010400 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Soy naaa-da sin ti</sub-title>
+    <sub-title lang="es">Photosynthesis in Our Schools</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.21.0/1</episode-num>
     <episode-num system="onscreen">S01E22</episode-num>
@@ -62879,7 +62879,7 @@
   </programme>
   <programme start="20261222010400 +0000" stop="20261222010500 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Secret Military Organization Recruiting Promo</sub-title>
+    <sub-title lang="es">Completely Powerful Guy 3</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.22.0/1</episode-num>
     <episode-num system="onscreen">S01E23</episode-num>
@@ -62887,7 +62887,7 @@
   </programme>
   <programme start="20261222010500 +0000" stop="20261222011000 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Secret Military Organization Babies</sub-title>
+    <sub-title lang="es">Haven&apos;t Seen You in Years</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.14.0/1</episode-num>
     <episode-num system="onscreen">S01E15</episode-num>
@@ -62895,7 +62895,7 @@
   </programme>
   <programme start="20261222011000 +0000" stop="20261222011100 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Buddy&apos;s 594 Uses for Bread</sub-title>
+    <sub-title lang="es">Penelope&apos;s Basket</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.13.0/1</episode-num>
     <episode-num system="onscreen">S01E14</episode-num>
@@ -62903,7 +62903,7 @@
   </programme>
   <programme start="20261222011100 +0000" stop="20261222011600 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Advertisement for Money</sub-title>
+    <sub-title lang="es">How They Got Their Names, Farmer John</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
@@ -62943,7 +62943,7 @@
   </programme>
   <programme start="20261222013000 +0000" stop="20261222013100 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Soy naaa-da sin ti</sub-title>
+    <sub-title lang="es">Photosynthesis in Our Schools</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.21.0/1</episode-num>
     <episode-num system="onscreen">S01E22</episode-num>
@@ -62951,7 +62951,7 @@
   </programme>
   <programme start="20261222013100 +0000" stop="20261222013400 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Soy naaa-da sin ti</sub-title>
+    <sub-title lang="es">Photosynthesis in Our Schools</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.21.0/1</episode-num>
     <episode-num system="onscreen">S01E22</episode-num>
@@ -63007,7 +63007,7 @@
   </programme>
   <programme start="20261222024200 +0000" stop="20261222025400 +0000" channel="cl#tooncast">
     <title lang="es">Los pequeños Looney Tunes</title>
-    <sub-title lang="es">Let Them Make Cake</sub-title>
+    <sub-title lang="es">Cereal Boxing</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.25.0/1</episode-num>
     <episode-num system="onscreen">S01E26</episode-num>
@@ -63015,7 +63015,7 @@
   </programme>
   <programme start="20261222025400 +0000" stop="20261222030400 +0000" channel="cl#tooncast">
     <title lang="es">Los pequeños Looney Tunes</title>
-    <sub-title lang="es">Let Them Make Cake</sub-title>
+    <sub-title lang="es">Cereal Boxing</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.25.0/1</episode-num>
     <episode-num system="onscreen">S01E26</episode-num>
@@ -63391,7 +63391,7 @@
   </programme>
   <programme start="20261222131600 +0000" stop="20261222131700 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">I Haven&apos;t Herd from You in Ages</sub-title>
+    <sub-title lang="es">The 1,962nd Secret Military Organization Honor Awards Ceremony</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.16.0/1</episode-num>
     <episode-num system="onscreen">S01E17</episode-num>
@@ -63399,7 +63399,7 @@
   </programme>
   <programme start="20261222131700 +0000" stop="20261222131800 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">A balar al club</sub-title>
+    <sub-title lang="es">Mystery Movie &quot;Murder at the Opera&quot;</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.10.0/1</episode-num>
     <episode-num system="onscreen">S01E11</episode-num>
@@ -63819,7 +63819,7 @@
   </programme>
   <programme start="20261223010300 +0000" stop="20261223010700 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Soy naaa-da sin ti</sub-title>
+    <sub-title lang="es">Photosynthesis in Our Schools</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.21.0/1</episode-num>
     <episode-num system="onscreen">S01E22</episode-num>
@@ -64289,7 +64289,7 @@
   </programme>
   <programme start="20261223131500 +0000" stop="20261223132100 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Advertisement for Money</sub-title>
+    <sub-title lang="es">How They Got Their Names, Farmer John</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
@@ -64305,7 +64305,7 @@
   </programme>
   <programme start="20261223132300 +0000" stop="20261223132500 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Killer Joe V. The Ham Sandwich</sub-title>
+    <sub-title lang="es">General Specific&apos;s Campaign Ad / Action 5 News Update</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.17.0/1</episode-num>
     <episode-num system="onscreen">S01E18</episode-num>
@@ -64319,7 +64319,7 @@
   </programme>
   <programme start="20261223132600 +0000" stop="20261223132700 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">A balar al club</sub-title>
+    <sub-title lang="es">Mystery Movie &quot;Murder at the Opera&quot;</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.10.0/1</episode-num>
     <episode-num system="onscreen">S01E11</episode-num>
@@ -64381,7 +64381,7 @@
   </programme>
   <programme start="20261223143900 +0000" stop="20261223145000 +0000" channel="cl#tooncast">
     <title lang="es">Los pequeños Looney Tunes</title>
-    <sub-title lang="es">Pig Who Cried Woof</sub-title>
+    <sub-title lang="es">Daffy Did It!</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.22.0/1</episode-num>
     <episode-num system="onscreen">S01E23</episode-num>
@@ -64743,7 +64743,7 @@
   </programme>
   <programme start="20261224011700 +0000" stop="20261224012400 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Advertisement for Money</sub-title>
+    <sub-title lang="es">How They Got Their Names, Farmer John</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
@@ -64759,7 +64759,7 @@
   </programme>
   <programme start="20261224012500 +0000" stop="20261224012700 +0000" channel="cl#tooncast">
     <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Killer Joe V. The Ham Sandwich</sub-title>
+    <sub-title lang="es">General Specific&apos;s Campaign Ad / Action 5 News Update</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.17.0/1</episode-num>
     <episode-num system="onscreen">S01E18</episode-num>
@@ -64845,7 +64845,7 @@
   </programme>
   <programme start="20261224023900 +0000" stop="20261224025000 +0000" channel="cl#tooncast">
     <title lang="es">Los pequeños Looney Tunes</title>
-    <sub-title lang="es">Pig Who Cried Woof</sub-title>
+    <sub-title lang="es">Daffy Did It!</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.22.0/1</episode-num>
     <episode-num system="onscreen">S01E23</episode-num>
@@ -72104,10 +72104,10 @@
     <image>https://cdn.mitvstatic.com/programs/cl_futbol-roma-vs-juventus-fecha-16-stadio-olimpico_l_m.jpg</image>
   </programme>
   <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="ESPN4LatinAmerica.us@South">
-    <title lang="es">Adiós Apache: amistoso de despedida de Carlos Tevez</title>
-    <title lang="en">Adiós Apache: amistoso de despedida de Carlos Tevez</title>
-    <category lang="es">Adiós Apache: amistoso de despedida de Carlos Tevez</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-adios-apache-amistoso-de-despedida-de-carlos-tevez_l_m.jpg</image>
+    <title lang="es">Adiós, Apache - Amistoso de despedida de Carlos Tevez</title>
+    <title lang="en">Adiós, Apache - Amistoso de despedida de Carlos Tevez</title>
+    <category lang="es">Adiós, Apache - Amistoso de despedida de Carlos Tevez</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-adios-apache-amistoso-de-despedida-de-carlos-tevez-1_l_m.jpg</image>
   </programme>
   <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="ESPN4LatinAmerica.us@South">
     <title lang="es">Final masculina, Buenos Aires Lawn Tennis Club, Buenos Aires, Argentina</title>
@@ -90489,7 +90489,7 @@
     <episode-num system="onscreen">S07E14</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_the-big-bang-theory-s07e14-the-convention-conundrum_l_m.jpg</image>
   </programme>
-  <programme start="20261223053900 +0000" stop="20261223063900 +0000" channel="WarnerChannel.us@Panregional">
+  <programme start="20261223053900 +0000" stop="20261223060100 +0000" channel="WarnerChannel.us@Panregional">
     <title lang="es">The Big Bang Theory</title>
     <sub-title lang="es">La manipulación de la locomoción</sub-title>
     <category lang="es">Serie</category>
@@ -90497,7 +90497,7 @@
     <episode-num system="onscreen">S07E15</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_the-big-bang-theory-s07e15-the-locomotive-manipulation_l_m.jpg</image>
   </programme>
-  <programme start="20261223053900 +0000" stop="20261223060100 +0000" channel="WarnerChannel.us@Panregional">
+  <programme start="20261223053900 +0000" stop="20261223063900 +0000" channel="WarnerChannel.us@Panregional">
     <title lang="es">The Big Bang Theory</title>
     <sub-title lang="es">La manipulación de la locomoción</sub-title>
     <category lang="es">Serie</category>
@@ -91007,14 +91007,14 @@
     <episode-num system="onscreen">S01E202</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_encantadas-s01e202_l_m.jpg</image>
   </programme>
-  <programme start="20261223053000 +0000" stop="20261223063000 +0000" channel="ZonaLatina.cl@SD">
+  <programme start="20261223053000 +0000" stop="20261223073000 +0000" channel="ZonaLatina.cl@SD">
     <title lang="es">Zona de estrellas</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">15.201.0/1</episode-num>
     <episode-num system="onscreen">S16E202</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_zona-de-estrellas-s16e202_l_m.jpg</image>
   </programme>
-  <programme start="20261223053000 +0000" stop="20261223073000 +0000" channel="ZonaLatina.cl@SD">
+  <programme start="20261223053000 +0000" stop="20261223063000 +0000" channel="ZonaLatina.cl@SD">
     <title lang="es">Zona de estrellas</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">15.201.0/1</episode-num>
