@@ -1,20 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="custom-epg" date="20261224103924 +0000">
+<tv generator-info-name="custom-epg" date="20261224185330 +0000">
   <channel id="mx#a-e-mundo">
     <display-name>A&amp;E</display-name>
   </channel>
-  <channel id="mx#a-plus">
-    <display-name>A+</display-name>
+  <channel id="mx#xh-gc-canal-5-hd">
+    <display-name>Canal 5 HD</display-name>
   </channel>
-  <channel id="AMCLatinAmerica.us@SD">
-    <display-name>AMC</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"/>
+  <channel id="Canal5.mx@SD">
+    <display-name>Canal 5</display-name>
+    <icon src="https://i.imgur.com/uZdVSoW.png"/>
   </channel>
-  <channel id="mx#animal-planet">
-    <display-name>Animal Planet</display-name>
-  </channel>
-  <channel id="mx#amc-hd">
-    <display-name>AMC HD</display-name>
+  <channel id="XEIPNTDT.mx@SD">
+    <display-name>Canal Once</display-name>
+    <icon src="https://i.imgur.com/K0351vF.png"/>
   </channel>
   <channel id="WOBI.ar@SD">
     <display-name>WOBI TV</display-name>
@@ -377,16 +375,18 @@
   <channel id="mx#axn">
     <display-name>AXN</display-name>
   </channel>
-  <channel id="mx#xh-gc-canal-5-hd">
-    <display-name>Canal 5 HD</display-name>
+  <channel id="mx#animal-planet">
+    <display-name>Animal Planet</display-name>
   </channel>
-  <channel id="Canal5.mx@SD">
-    <display-name>Canal 5</display-name>
-    <icon src="https://i.imgur.com/uZdVSoW.png"/>
+  <channel id="mx#amc-hd">
+    <display-name>AMC HD</display-name>
   </channel>
-  <channel id="XEIPNTDT.mx@SD">
-    <display-name>Canal Once</display-name>
-    <icon src="https://i.imgur.com/K0351vF.png"/>
+  <channel id="AMCLatinAmerica.us@SD">
+    <display-name>AMC</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"/>
+  </channel>
+  <channel id="mx#a-plus">
+    <display-name>A+</display-name>
   </channel>
   <programme start="20261224040000 +0000" stop="20261224062000 +0000" channel="AMCLatinAmerica.us@SD">
     <title lang="es">Un lugar llamado Notting Hill</title>
@@ -657,14 +657,14 @@
     <rating><value>4.9</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_la-saga-crepusculo-amanecer-parte-i-2011_l_m.jpg</image>
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="AMCLatinAmerica.us@SD">
+  <programme start="20261226040000 +0000" stop="20261226060500 +0000" channel="AMCLatinAmerica.us@SD">
     <title lang="es">Crepúsculo la saga: Amanecer - Parte 2</title>
     <title lang="en">The Twilight Saga: Breaking Dawn - Part 2</title>
     <category lang="es">Aventura</category>
     <rating><value>5.6</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_crepusculo-la-saga-amanecer-parte-2-2012_l_m.jpg</image>
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226060500 +0000" channel="AMCLatinAmerica.us@SD">
+  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="AMCLatinAmerica.us@SD">
     <title lang="es">Crepúsculo la saga: Amanecer - Parte 2</title>
     <title lang="en">The Twilight Saga: Breaking Dawn - Part 2</title>
     <category lang="es">Aventura</category>
@@ -1775,11 +1775,16 @@
     <title lang="en">Teatro filmado</title>
     <image>https://cdn.mitvstatic.com/programs/mx_el-grinch-el-ladron-de-la-navidad_l_m.jpg</image>
   </programme>
-  <programme start="20261224161000 +0000" stop="20261224190000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
+  <programme start="20261224161000 +0000" stop="20261224183000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
     <title lang="es">Festival Internacional Santa Lucía</title>
     <title lang="en">- Ballet de Monterrey: la bella durmiente</title>
     <category lang="es">- Ballet de Monterrey: la bella durmiente</category>
     <image>https://cdn.mitvstatic.com/programs/mx_festival-internacional-santa-lucia-ballet-de-monterrey-la-bella-durmiente_l_m.jpg</image>
+  </programme>
+  <programme start="20261224183000 +0000" stop="20261224190000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
+    <title lang="es">Paraguay 76</title>
+    <title lang="en">Drama</title>
+    <image>https://cdn.mitvstatic.com/programs/mx_paraguay-76-2015_l_m.jpg</image>
   </programme>
   <programme start="20261224190000 +0000" stop="20261224203000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
     <title lang="es">El sol a mi lado</title>
@@ -1793,13 +1798,13 @@
     <category lang="es">Infantil</category>
     <image>https://cdn.mitvstatic.com/programs/mx_clic-clac-1_l_m.jpg</image>
   </programme>
-  <programme start="20261224230000 +0000" stop="20261224232500 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
+  <programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
     <title lang="es">Navidad TV: el origen de las fiestas</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_navidad-tv-el-origen-de-las-fiestas-1_l_m.jpg</image>
   </programme>
-  <programme start="20261224232500 +0000" stop="20261225010000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
+  <programme start="20261224233000 +0000" stop="20261225010000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
     <title lang="es">Festival Internacional Santa Lucía</title>
     <title lang="en">- París y el romanticismo orquesta de cámara de Toulouse</title>
     <category lang="es">- París y el romanticismo orquesta de cámara de Toulouse</category>
@@ -1823,21 +1828,20 @@
     <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
   </programme>
   <programme start="20261225060000 +0000" stop="20261225073000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
-    <title lang="es">Scrooge: Cuento de Navidad</title>
-    <title lang="en">Scrooge: A Christmas Carol</title>
-    <category lang="es">Animación</category>
-    <rating><value>6.2</value></rating>
-    <image>https://cdn.mitvstatic.com/programs/mx_scrooge-cuento-de-navidad-2022_l_m.jpg</image>
-  </programme>
-  <programme start="20261225073000 +0000" stop="20261225093000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
-    <title lang="es">El cascanueces</title>
-    <title lang="en">D.Animados</title>
-    <image>https://cdn.mitvstatic.com/programs/mx_el-cascanueces-2021_l_m.jpg</image>
-  </programme>
-  <programme start="20261225093000 +0000" stop="20261225110000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
     <title lang="es">El Grinch, el ladrón de la Navidad</title>
     <title lang="en">Teatro filmado</title>
     <image>https://cdn.mitvstatic.com/programs/mx_el-grinch-el-ladron-de-la-navidad_l_m.jpg</image>
+  </programme>
+  <programme start="20261225073000 +0000" stop="20261225093000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
+    <title lang="es">El cascanueces, Ballet de Monterrey</title>
+    <category lang="es">Musical</category>
+    <image>https://cdn.mitvstatic.com/programs/mx_el-cascanueces-ballet-de-monterrey-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261225093000 +0000" stop="20261225110000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
+    <title lang="es">Festival Internacional Santa Lucía</title>
+    <title lang="en">- París y el romanticismo orquesta de cámara de Toulouse</title>
+    <category lang="es">- París y el romanticismo orquesta de cámara de Toulouse</category>
+    <image>https://cdn.mitvstatic.com/programs/mx_festival-internacional-santa-lucia-paris-y-el-romanticismo-orquesta-de-camara-de-toulouse_l_m.jpg</image>
   </programme>
   <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
     <title lang="es">CV directo</title>
@@ -1874,10 +1878,10 @@
     <image>https://cdn.mitvstatic.com/programs/mx_la-mezcladora-navidad-fecha-para-el-arte-y-el-diseno_l_m.jpg</image>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225173000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
-    <title lang="es">Navidad sinfónica: del danzón al cascanueces</title>
-    <title lang="en">- Orquesta Carlos Chávez</title>
-    <category lang="es">- Orquesta Carlos Chávez</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_tvepisode_l_m.jpg</image>
+    <title lang="es">Festival Internacional Santa Lucía</title>
+    <title lang="en">- Gala de la Escuela Superior de Música y Danza de Monterrey</title>
+    <category lang="es">- Gala de la Escuela Superior de Música y Danza de Monterrey</category>
+    <image>https://cdn.mitvstatic.com/programs/mx_festival-internacional-santa-lucia-gala-de-la-escuela-superior-de-musica-y-danza-de-monterrey_l_m.jpg</image>
   </programme>
   <programme start="20261225173000 +0000" stop="20261225190000 +0000" channel="Canal22MetropolitanayNacional.mx@SD">
     <title lang="es">Festival Internacional Santa Lucía</title>
@@ -2939,7 +2943,7 @@
     <episode-num system="onscreen">S07E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mexicanicos-s07e04-el-primer-motorhome-super-charger-reforzado_l_m.jpg</image>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225124800 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225120000 +0000" stop="20261225124500 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Construcciones remotas</title>
     <sub-title lang="es">Casa subterránea en Idaho</sub-title>
     <category lang="es">Serie</category>
@@ -2947,7 +2951,7 @@
     <episode-num system="onscreen">S07E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_construcciones-remotas-s07e05-casa-subterranea-en-idaho_l_m.jpg</image>
   </programme>
-  <programme start="20261225124800 +0000" stop="20261225133700 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225124500 +0000" stop="20261225133500 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Hombres del Ártico</title>
     <sub-title lang="es">Sangre nueva</sub-title>
     <category lang="es">Serie</category>
@@ -2955,7 +2959,7 @@
     <episode-num system="onscreen">S03E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_hombres-del-artico-s03e05-sangre-nueva_l_m.jpg</image>
   </programme>
-  <programme start="20261225133700 +0000" stop="20261225142600 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225133500 +0000" stop="20261225142300 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Alaska: hombres primitivos</title>
     <sub-title lang="es">Las opciones de tratamiento</sub-title>
     <category lang="es">Serie</category>
@@ -2963,7 +2967,7 @@
     <episode-num system="onscreen">S07E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_alaska-hombres-primitivos-s07e05-el-codigo-de-alaska_l_m.jpg</image>
   </programme>
-  <programme start="20261225142600 +0000" stop="20261225151500 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225142300 +0000" stop="20261225151200 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Alaska: hombres primitivos</title>
     <sub-title lang="es">Una decisión crítica</sub-title>
     <category lang="es">Serie</category>
@@ -2971,13 +2975,13 @@
     <episode-num system="onscreen">S03E29</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_alaska-hombres-primitivos-s03e29-una-decision-critica_l_m.jpg</image>
   </programme>
-  <programme start="20261225151500 +0000" stop="20261225160400 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225151200 +0000" stop="20261225155700 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Alaska: Hombres primitivos - Navidad en Browntown</title>
     <title lang="en">Reality Show</title>
     <category lang="es">Reality Show</category>
     <image>https://cdn.mitvstatic.com/programs/mx_alaska-hombres-primitivos-navidad-en-browntown_l_m.jpg</image>
   </programme>
-  <programme start="20261225160400 +0000" stop="20261225165300 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225155700 +0000" stop="20261225164700 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: campamento salvaje</title>
     <sub-title lang="es">1</sub-title>
     <category lang="es">Serie</category>
@@ -2985,7 +2989,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-campamento-salvaje-s01e01-1_l_m.jpg</image>
   </programme>
-  <programme start="20261225165300 +0000" stop="20261225174200 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225164700 +0000" stop="20261225173700 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: campamento salvaje</title>
     <sub-title lang="es">1</sub-title>
     <category lang="es">Serie</category>
@@ -2993,35 +2997,35 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-campamento-salvaje-s01e02-1_l_m.jpg</image>
   </programme>
-  <programme start="20261225174200 +0000" stop="20261225183100 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225173700 +0000" stop="20261225182700 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: campamento salvaje</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-campamento-salvaje-s01e03_l_m.jpg</image>
   </programme>
-  <programme start="20261225183100 +0000" stop="20261225192000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225182700 +0000" stop="20261225191400 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: campamento salvaje</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-campamento-salvaje-s01e04_l_m.jpg</image>
   </programme>
-  <programme start="20261225192000 +0000" stop="20261225201000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225191400 +0000" stop="20261225200500 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: campamento salvaje</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <episode-num system="onscreen">S01E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-campamento-salvaje-s01e05_l_m.jpg</image>
   </programme>
-  <programme start="20261225201000 +0000" stop="20261225210000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225200500 +0000" stop="20261225205500 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: campamento salvaje</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <episode-num system="onscreen">S01E06</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-campamento-salvaje-s01e06_l_m.jpg</image>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225215000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225205500 +0000" stop="20261225214600 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: rituales del mundo</title>
     <sub-title lang="es">Etiopía</sub-title>
     <category lang="es">Serie</category>
@@ -3029,7 +3033,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-rituales-del-mundo-s01e01-etiopia_l_m.jpg</image>
   </programme>
-  <programme start="20261225215000 +0000" stop="20261225224000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225214600 +0000" stop="20261225223600 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: rituales del mundo</title>
     <sub-title lang="es">Brasil</sub-title>
     <category lang="es">Serie</category>
@@ -3037,7 +3041,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-rituales-del-mundo-s01e02-brasil_l_m.jpg</image>
   </programme>
-  <programme start="20261225224000 +0000" stop="20261225233000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225223600 +0000" stop="20261225232700 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: rituales del mundo</title>
     <sub-title lang="es">Tanzania</sub-title>
     <category lang="es">Serie</category>
@@ -3045,7 +3049,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-rituales-del-mundo-s01e03-tanzania_l_m.jpg</image>
   </programme>
-  <programme start="20261225233000 +0000" stop="20261226002000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261225232700 +0000" stop="20261226001800 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: rituales del mundo</title>
     <sub-title lang="es">Interior de Mongolia</sub-title>
     <category lang="es">Serie</category>
@@ -3053,7 +3057,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-rituales-del-mundo-s01e04-interior-de-mongolia_l_m.jpg</image>
   </programme>
-  <programme start="20261226002000 +0000" stop="20261226011000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261226001800 +0000" stop="20261226010700 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: rituales del mundo</title>
     <sub-title lang="es">Ecuador</sub-title>
     <category lang="es">Serie</category>
@@ -3061,7 +3065,7 @@
     <episode-num system="onscreen">S01E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-rituales-del-mundo-s01e05-ecuador_l_m.jpg</image>
   </programme>
-  <programme start="20261226011000 +0000" stop="20261226020000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261226010700 +0000" stop="20261226015900 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Ed Stafford: rituales del mundo</title>
     <sub-title lang="es">Shaolin</sub-title>
     <category lang="es">Serie</category>
@@ -3069,14 +3073,14 @@
     <episode-num system="onscreen">S01E06</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_ed-stafford-rituales-del-mundo-s01e06-shaolin_l_m.jpg</image>
   </programme>
-  <programme start="20261226020000 +0000" stop="20261226025000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261226015900 +0000" stop="20261226025000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Mexicánicos, la carrera panamericana</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mexicanicos-la-carrera-panamericana-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261226025000 +0000" stop="20261226034000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261226025000 +0000" stop="20261226034100 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Mexicánicos</title>
     <sub-title lang="es">Edén Muñoz &amp; Carrozas Expo</sub-title>
     <category lang="es">Serie</category>
@@ -3084,14 +3088,14 @@
     <episode-num system="onscreen">S10E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mexicanicos-s10e03-chicago_l_m.jpg</image>
   </programme>
-  <programme start="20261226034000 +0000" stop="20261226043000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261226034100 +0000" stop="20261226043300 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Navidad a la Mexicánicos</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_navidad-a-la-mexicanicos-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261226043000 +0000" stop="20261226052000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261226043300 +0000" stop="20261226052400 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Mexicánicos</title>
     <sub-title lang="es">Voz de mando</sub-title>
     <category lang="es">Serie</category>
@@ -3099,7 +3103,7 @@
     <episode-num system="onscreen">S06E07</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mexicanicos-s06e07-voz-de-mando_l_m.jpg</image>
   </programme>
-  <programme start="20261226052000 +0000" stop="20261226062000 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261226052400 +0000" stop="20261226061400 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Mexicánicos</title>
     <sub-title lang="es">José Eduardo Derbez + Hummer Vaca</sub-title>
     <category lang="es">Serie</category>
@@ -3107,7 +3111,7 @@
     <episode-num system="onscreen">S12E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mexicanicos-s12e03-jose-eduardo-derbez-hummer-vaca_l_m.jpg</image>
   </programme>
-  <programme start="20261226052400 +0000" stop="20261226061400 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
+  <programme start="20261226052400 +0000" stop="20261226062400 +0000" channel="DiscoveryChannelLatinAmerica.us@Mexico">
     <title lang="es">Mexicánicos</title>
     <sub-title lang="es">José Eduardo Derbez + Hummer Vaca</sub-title>
     <category lang="es">Serie</category>
@@ -3530,7 +3534,7 @@
   </programme>
   <programme start="20261224145700 +0000" stop="20261224152800 +0000" channel="DisneyChannelLatinAmerica.ar@North">
     <title lang="es">Kiff</title>
-    <sub-title lang="es">Atrapados / Historia de un corte</sub-title>
+    <sub-title lang="es">¿Por qué no estornuda Kiff? ¿Quieren conocer a su héroe seguros?</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <episode-num system="onscreen">S02E03</episode-num>
@@ -8794,12 +8798,12 @@
     <image>https://cdn.mitvstatic.com/programs/mx_un-vinculo-especial-s01e03-viaje-con-la-cabra_l_m.jpg</image>
   </programme>
   <programme start="20261224073600 +0000" stop="20261224082400 +0000" channel="mx#animal-planet">
-    <title lang="es">Los Irwin</title>
-    <sub-title lang="es">Las tortugas luchan</sub-title>
+    <title lang="es">Crikey! It&apos;s the Irwins: Extra Bites</title>
+    <sub-title lang="es">Las tortugas comienzan su camino</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">1.9.0/1</episode-num>
     <episode-num system="onscreen">S02E10</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_los-irwin-s02e10-las-tortugas-luchan_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_crikey-it-s-the-irwins-extra-bites-s02e10-las-tortugas-comienzan-su-camino_l_m.jpg</image>
   </programme>
   <programme start="20261224082400 +0000" stop="20261224090900 +0000" channel="mx#animal-planet">
     <title lang="es">Wild Frank: En busca del dragón</title>
@@ -8912,12 +8916,12 @@
     <image>https://cdn.mitvstatic.com/programs/mx_un-vinculo-especial-s01e03-viaje-con-la-cabra_l_m.jpg</image>
   </programme>
   <programme start="20261224195900 +0000" stop="20261224204900 +0000" channel="mx#animal-planet">
-    <title lang="es">Los Irwin</title>
-    <sub-title lang="es">Las tortugas luchan</sub-title>
+    <title lang="es">Crikey! It&apos;s the Irwins: Extra Bites</title>
+    <sub-title lang="es">Las tortugas comienzan su camino</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">1.9.0/1</episode-num>
     <episode-num system="onscreen">S02E10</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_los-irwin-s02e10-las-tortugas-luchan_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_crikey-it-s-the-irwins-extra-bites-s02e10-las-tortugas-comienzan-su-camino_l_m.jpg</image>
   </programme>
   <programme start="20261224204900 +0000" stop="20261224213300 +0000" channel="mx#animal-planet">
     <title lang="es">Wild Frank: En busca del dragón</title>
@@ -9006,7 +9010,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_criaturas-misteriosas-s01e04-el-aullador-de-ozark_l_m.jpg</image>
   </programme>
-  <programme start="20261225053100 +0000" stop="20261225063100 +0000" channel="mx#animal-planet">
+  <programme start="20261225053100 +0000" stop="20261225062100 +0000" channel="mx#animal-planet">
     <title lang="es">Criaturas misteriosas</title>
     <sub-title lang="es">La guarida de la anaconda</sub-title>
     <category lang="es">Serie</category>
@@ -9014,7 +9018,7 @@
     <episode-num system="onscreen">S01E06</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_criaturas-misteriosas-s01e06-la-guarida-de-la-anaconda_l_m.jpg</image>
   </programme>
-  <programme start="20261225053100 +0000" stop="20261225062100 +0000" channel="mx#animal-planet">
+  <programme start="20261225053100 +0000" stop="20261225063100 +0000" channel="mx#animal-planet">
     <title lang="es">Criaturas misteriosas</title>
     <sub-title lang="es">La guarida de la anaconda</sub-title>
     <category lang="es">Serie</category>
@@ -9077,7 +9081,7 @@
     <episode-num system="onscreen">S09E15</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_guardianes-de-texas-s09e15-evidencia-de-sangre_l_m.jpg</image>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225124800 +0000" channel="mx#animal-planet">
+  <programme start="20261225120000 +0000" stop="20261225124900 +0000" channel="mx#animal-planet">
     <title lang="es">Mascotas revoltosas</title>
     <sub-title lang="es">Mascotas hiperactivas</sub-title>
     <category lang="es">Serie</category>
@@ -9085,7 +9089,7 @@
     <episode-num system="onscreen">S03E07</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mascotas-revoltosas-s03e07-mascotas-hiperactivas_l_m.jpg</image>
   </programme>
-  <programme start="20261225124800 +0000" stop="20261225133600 +0000" channel="mx#animal-planet">
+  <programme start="20261225124900 +0000" stop="20261225133900 +0000" channel="mx#animal-planet">
     <title lang="es">Dra. Dee: veterinaria de Alaska</title>
     <sub-title lang="es">Cirugía en la lavandería</sub-title>
     <category lang="es">Serie</category>
@@ -9093,7 +9097,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_dra-dee-veterinaria-de-alaska-s01e03-laundromat-surgery_l_m.jpg</image>
   </programme>
-  <programme start="20261225133600 +0000" stop="20261225142400 +0000" channel="mx#animal-planet">
+  <programme start="20261225133900 +0000" stop="20261225142800 +0000" channel="mx#animal-planet">
     <title lang="es">Dra. Dee: veterinaria de Alaska</title>
     <sub-title lang="es">La furia del caballo</sub-title>
     <category lang="es">Serie</category>
@@ -9101,7 +9105,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_dra-dee-veterinaria-de-alaska-s01e04-la-furia-del-caballo_l_m.jpg</image>
   </programme>
-  <programme start="20261225142400 +0000" stop="20261225151200 +0000" channel="mx#animal-planet">
+  <programme start="20261225142800 +0000" stop="20261225151600 +0000" channel="mx#animal-planet">
     <title lang="es">Caminando con elefantes</title>
     <sub-title lang="es">Unirse a la manada</sub-title>
     <category lang="es">Serie</category>
@@ -9109,7 +9113,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_caminando-con-elefantes-s01e01-unirse-a-la-manada_l_m.jpg</image>
   </programme>
-  <programme start="20261225151200 +0000" stop="20261225160000 +0000" channel="mx#animal-planet">
+  <programme start="20261225151600 +0000" stop="20261225160400 +0000" channel="mx#animal-planet">
     <title lang="es">Caminando con elefantes</title>
     <sub-title lang="es">Hombre vs. elefante</sub-title>
     <category lang="es">Serie</category>
@@ -9117,7 +9121,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_caminando-con-elefantes-s01e02-hombre-vs-elefante_l_m.jpg</image>
   </programme>
-  <programme start="20261225160000 +0000" stop="20261225164800 +0000" channel="mx#animal-planet">
+  <programme start="20261225160400 +0000" stop="20261225165300 +0000" channel="mx#animal-planet">
     <title lang="es">Caminando con elefantes</title>
     <sub-title lang="es">El peligroso final del viaje</sub-title>
     <category lang="es">Serie</category>
@@ -9125,7 +9129,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_caminando-con-elefantes-s01e03-el-peligroso-final-del-viaje_l_m.jpg</image>
   </programme>
-  <programme start="20261225164800 +0000" stop="20261225173600 +0000" channel="mx#animal-planet">
+  <programme start="20261225165300 +0000" stop="20261225174300 +0000" channel="mx#animal-planet">
     <title lang="es">Guardianes de Texas</title>
     <sub-title lang="es">Choques e incendios</sub-title>
     <category lang="es">Serie</category>
@@ -9133,7 +9137,7 @@
     <episode-num system="onscreen">S07E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_guardianes-de-texas-s07e02-choques-e-incendios_l_m.jpg</image>
   </programme>
-  <programme start="20261225173600 +0000" stop="20261225182400 +0000" channel="mx#animal-planet">
+  <programme start="20261225174300 +0000" stop="20261225183100 +0000" channel="mx#animal-planet">
     <title lang="es">Guardianes de Texas</title>
     <sub-title lang="es">El punto más bajo</sub-title>
     <category lang="es">Serie</category>
@@ -9141,7 +9145,7 @@
     <episode-num system="onscreen">S07E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_guardianes-de-texas-s07e03-el-punto-mas-bajo_l_m.jpg</image>
   </programme>
-  <programme start="20261225182400 +0000" stop="20261225191200 +0000" channel="mx#animal-planet">
+  <programme start="20261225183100 +0000" stop="20261225192000 +0000" channel="mx#animal-planet">
     <title lang="es">El último de su especie</title>
     <sub-title lang="es">El tigre de Java</sub-title>
     <category lang="es">Serie</category>
@@ -9149,7 +9153,7 @@
     <episode-num system="onscreen">S01E07</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_el-ultimo-de-su-especie-s01e07-el-tigre-de-java_l_m.jpg</image>
   </programme>
-  <programme start="20261225191200 +0000" stop="20261225200000 +0000" channel="mx#animal-planet">
+  <programme start="20261225192000 +0000" stop="20261225200800 +0000" channel="mx#animal-planet">
     <title lang="es">El acuario</title>
     <sub-title lang="es">Lagartos fantasma</sub-title>
     <category lang="es">Serie</category>
@@ -9157,14 +9161,14 @@
     <episode-num system="onscreen">S02E08</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_el-acuario-s02e08-lagartos-fantasma_l_m.jpg</image>
   </programme>
-  <programme start="20261225200000 +0000" stop="20261225204800 +0000" channel="mx#animal-planet">
+  <programme start="20261225200800 +0000" stop="20261225205700 +0000" channel="mx#animal-planet">
     <title lang="es">Historias animales</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_historias-animales-s01e04_l_m.jpg</image>
   </programme>
-  <programme start="20261225204800 +0000" stop="20261225213600 +0000" channel="mx#animal-planet">
+  <programme start="20261225205700 +0000" stop="20261225214600 +0000" channel="mx#animal-planet">
     <title lang="es">Criaturas misteriosas</title>
     <sub-title lang="es">El aullador de Ozark</sub-title>
     <category lang="es">Serie</category>
@@ -9172,7 +9176,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_criaturas-misteriosas-s01e02-brujeria-de-cocodrilo_l_m.jpg</image>
   </programme>
-  <programme start="20261225213600 +0000" stop="20261225222400 +0000" channel="mx#animal-planet">
+  <programme start="20261225214600 +0000" stop="20261225223500 +0000" channel="mx#animal-planet">
     <title lang="es">Criaturas misteriosas</title>
     <sub-title lang="es">El demonio de Perú</sub-title>
     <category lang="es">Serie</category>
@@ -9180,7 +9184,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_criaturas-misteriosas-s01e04-el-aullador-de-ozark_l_m.jpg</image>
   </programme>
-  <programme start="20261225222400 +0000" stop="20261225231200 +0000" channel="mx#animal-planet">
+  <programme start="20261225223500 +0000" stop="20261225232400 +0000" channel="mx#animal-planet">
     <title lang="es">Criaturas misteriosas</title>
     <sub-title lang="es">La guarida de la anaconda</sub-title>
     <category lang="es">Serie</category>
@@ -9188,14 +9192,14 @@
     <episode-num system="onscreen">S01E06</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_criaturas-misteriosas-s01e06-la-guarida-de-la-anaconda_l_m.jpg</image>
   </programme>
-  <programme start="20261225231200 +0000" stop="20261226000000 +0000" channel="mx#animal-planet">
+  <programme start="20261225232400 +0000" stop="20261226001000 +0000" channel="mx#animal-planet">
     <title lang="es">Wild Frank en México</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">4.2.0/1</episode-num>
     <episode-num system="onscreen">S05E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_wild-frank-en-mexico-s05e03_l_m.jpg</image>
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226004800 +0000" channel="mx#animal-planet">
+  <programme start="20261226001000 +0000" stop="20261226005900 +0000" channel="mx#animal-planet">
     <title lang="es">Un vínculo especial</title>
     <sub-title lang="es">Viaje con la cabra</sub-title>
     <category lang="es">Serie</category>
@@ -9203,15 +9207,15 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_un-vinculo-especial-s01e03-viaje-con-la-cabra_l_m.jpg</image>
   </programme>
-  <programme start="20261226004800 +0000" stop="20261226013600 +0000" channel="mx#animal-planet">
-    <title lang="es">Los Irwin</title>
-    <sub-title lang="es">Las tortugas luchan</sub-title>
+  <programme start="20261226005900 +0000" stop="20261226014800 +0000" channel="mx#animal-planet">
+    <title lang="es">Crikey! It&apos;s the Irwins: Extra Bites</title>
+    <sub-title lang="es">Las tortugas comienzan su camino</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">1.9.0/1</episode-num>
     <episode-num system="onscreen">S02E10</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_los-irwin-s02e10-las-tortugas-luchan_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_crikey-it-s-the-irwins-extra-bites-s02e10-las-tortugas-comienzan-su-camino_l_m.jpg</image>
   </programme>
-  <programme start="20261226013600 +0000" stop="20261226022400 +0000" channel="mx#animal-planet">
+  <programme start="20261226014800 +0000" stop="20261226023600 +0000" channel="mx#animal-planet">
     <title lang="es">Mascotas revoltosas</title>
     <sub-title lang="es">Aficionados a la comida</sub-title>
     <category lang="es">Serie</category>
@@ -9219,7 +9223,7 @@
     <episode-num system="onscreen">S03E08</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mascotas-revoltosas-s03e08-aficionados-a-la-comida_l_m.jpg</image>
   </programme>
-  <programme start="20261226022400 +0000" stop="20261226031200 +0000" channel="mx#animal-planet">
+  <programme start="20261226023600 +0000" stop="20261226032600 +0000" channel="mx#animal-planet">
     <title lang="es">Dra. Dee: veterinaria de Alaska</title>
     <sub-title lang="es">No te metas con mamá</sub-title>
     <category lang="es">Serie</category>
@@ -9227,7 +9231,7 @@
     <episode-num system="onscreen">S01E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_dra-dee-veterinaria-de-alaska-s01e05-no-te-metas-con-mama_l_m.jpg</image>
   </programme>
-  <programme start="20261226031200 +0000" stop="20261226040000 +0000" channel="mx#animal-planet">
+  <programme start="20261226032600 +0000" stop="20261226041400 +0000" channel="mx#animal-planet">
     <title lang="es">Dra. Dee: veterinaria de Alaska</title>
     <sub-title lang="es">La temporada</sub-title>
     <category lang="es">Serie</category>
@@ -9235,7 +9239,7 @@
     <episode-num system="onscreen">S01E06</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_dra-dee-veterinaria-de-alaska-s01e06-la-temporada_l_m.jpg</image>
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226044800 +0000" channel="mx#animal-planet">
+  <programme start="20261226041400 +0000" stop="20261226045900 +0000" channel="mx#animal-planet">
     <title lang="es">Río sin retorno</title>
     <sub-title lang="es">De vuelta a la vida</sub-title>
     <category lang="es">Serie</category>
@@ -9243,7 +9247,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_rio-sin-retorno-s01e01-roaring-back-to-life_l_m.jpg</image>
   </programme>
-  <programme start="20261226044800 +0000" stop="20261226053600 +0000" channel="mx#animal-planet">
+  <programme start="20261226045900 +0000" stop="20261226054500 +0000" channel="mx#animal-planet">
     <title lang="es">Río sin retorno</title>
     <sub-title lang="es">La hacienda</sub-title>
     <category lang="es">Serie</category>
@@ -9251,7 +9255,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_rio-sin-retorno-s01e02-la-hacienda_l_m.jpg</image>
   </programme>
-  <programme start="20261226053600 +0000" stop="20261226063600 +0000" channel="mx#animal-planet">
+  <programme start="20261226054500 +0000" stop="20261226063000 +0000" channel="mx#animal-planet">
     <title lang="es">Río sin retorno</title>
     <sub-title lang="es">Respuesta rápida</sub-title>
     <category lang="es">Serie</category>
@@ -9259,7 +9263,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_rio-sin-retorno-s01e03-respuesta-rapida_l_m.jpg</image>
   </programme>
-  <programme start="20261226054500 +0000" stop="20261226063000 +0000" channel="mx#animal-planet">
+  <programme start="20261226054500 +0000" stop="20261226064500 +0000" channel="mx#animal-planet">
     <title lang="es">Río sin retorno</title>
     <sub-title lang="es">Respuesta rápida</sub-title>
     <category lang="es">Serie</category>
@@ -14676,16 +14680,16 @@
     <image>https://cdn.mitvstatic.com/programs/mx_cnn-negocios-con-gabi-frias_l_m.jpg</image>
   </programme>
   <programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="mx#cnn-en-espanol">
-    <title lang="es">Conclusiones</title>
-    <title lang="en">Periodístico</title>
-    <category lang="es">Periodístico</category>
-    <image>https://cdn.mitvstatic.com/programs/mx_conclusiones_l_m.jpg</image>
+    <title lang="es">Héroes de CNN: un tributo estelar</title>
+    <title lang="en">Especial</title>
+    <category lang="es">Especial</category>
+    <image>https://cdn.mitvstatic.com/programs/mx_heroes-de-cnn-un-tributo-estelar_l_m.jpg</image>
   </programme>
   <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="mx#cnn-en-espanol">
-    <title lang="es">Deportes CNN</title>
+    <title lang="es">2026 y un Mundial de Fútbol tan grande como polémico</title>
     <title lang="en">Deportes CNN</title>
     <category lang="es">Deportes CNN</category>
-    <image>https://cdn.mitvstatic.com/programs/mx_noticiero-deportes-cnn_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_noticiero-2026-y-un-mundial-de-futbol-tan-grande-como-polemico_l_m.jpg</image>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="mx#cnn-en-espanol">
     <title lang="es">Perspectivas de México</title>
@@ -17941,7 +17945,7 @@
     <episode-num system="onscreen">S11E13</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_misterios-en-el-museo-s11e13-una-pequena-pulsacion-el-dr-dan-y-el-verdadero-batman_l_m.jpg</image>
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226034800 +0000" channel="mx#discovery-hd-theater">
+  <programme start="20261226030000 +0000" stop="20261226035200 +0000" channel="mx#discovery-hd-theater">
     <title lang="es">Iglesias: secretos y leyendas</title>
     <sub-title lang="es">Scientology, John Hughes y el asesinato de Napoleón</sub-title>
     <category lang="es">Serie</category>
@@ -17949,7 +17953,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_iglesias-secretos-y-leyendas-s00e03-scientology-joh-hughes-y-el-asesinato-de-napoleon_l_m.jpg</image>
   </programme>
-  <programme start="20261226034800 +0000" stop="20261226043600 +0000" channel="mx#discovery-hd-theater">
+  <programme start="20261226035200 +0000" stop="20261226043600 +0000" channel="mx#discovery-hd-theater">
     <title lang="es">El museo embrujado</title>
     <sub-title lang="es">Demonios bajo las escaleras</sub-title>
     <category lang="es">Serie</category>
@@ -18495,7 +18499,7 @@
     <episode-num system="onscreen">S03E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_buddy-vs-duff-s03e01-reino-animal_l_m.jpg</image>
   </programme>
-  <programme start="20261225124800 +0000" stop="20261225133600 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225124800 +0000" stop="20261225133500 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Competencia de galletas de Navidad</title>
     <sub-title lang="es">El dulce hogar de Santa</sub-title>
     <category lang="es">Serie</category>
@@ -18503,7 +18507,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_competencia-de-galletas-de-navidad-s01e04-el-dulce-hogar-de-santa_l_m.jpg</image>
   </programme>
-  <programme start="20261225133600 +0000" stop="20261225151300 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225133500 +0000" stop="20261225150800 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Todo en 90 días: antes del viaje</title>
     <sub-title lang="es">Captura 22</sub-title>
     <category lang="es">Serie</category>
@@ -18511,21 +18515,21 @@
     <episode-num system="onscreen">S07E12</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_todo-en-90-dias-antes-del-viaje-s07e12-captura-22_l_m.jpg</image>
   </programme>
-  <programme start="20261225151300 +0000" stop="20261225160100 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225150800 +0000" stop="20261225155700 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Clínica de la piel</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <episode-num system="onscreen">S02E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_clinica-de-la-piel-s02e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225160100 +0000" stop="20261225165000 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225155700 +0000" stop="20261225164500 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Historias de peso: clínica de obesidad</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_historias-de-peso-clinica-de-obesidad-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225165000 +0000" stop="20261225173900 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225164500 +0000" stop="20261225173400 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Casados con secretos</title>
     <sub-title lang="es">El lado oscuro</sub-title>
     <category lang="es">Serie</category>
@@ -18533,7 +18537,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_casados-con-secretos-s01e01-el-lado-oscuro_l_m.jpg</image>
   </programme>
-  <programme start="20261225173900 +0000" stop="20261225182800 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225173400 +0000" stop="20261225182100 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Casados con secretos</title>
     <sub-title lang="es">La obsesión tiene un precio</sub-title>
     <category lang="es">Serie</category>
@@ -18541,7 +18545,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_casados-con-secretos-s01e02-la-obsesion-tiene-un-precio_l_m.jpg</image>
   </programme>
-  <programme start="20261225182800 +0000" stop="20261225191400 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225182100 +0000" stop="20261225190600 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadilla en la cocina</title>
     <sub-title lang="es">Restaurante Blakes Place</sub-title>
     <category lang="es">Serie</category>
@@ -18549,7 +18553,7 @@
     <episode-num system="onscreen">S09E10</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s09e10-restaurante-blakes-place_l_m.jpg</image>
   </programme>
-  <programme start="20261225191400 +0000" stop="20261225200300 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225190600 +0000" stop="20261225195700 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Competencia de galletas de Navidad</title>
     <sub-title lang="es">La Navidad antes y ahora</sub-title>
     <category lang="es">Serie</category>
@@ -18557,7 +18561,7 @@
     <episode-num system="onscreen">S06E06</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_competencia-de-galletas-de-navidad-s06e06-la-navidad-antes-y-ahora_l_m.jpg</image>
   </programme>
-  <programme start="20261225200300 +0000" stop="20261225205100 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225195700 +0000" stop="20261225204600 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">100 cocineros</title>
     <sub-title lang="es">18 cocineros sobreviven</sub-title>
     <category lang="es">Serie</category>
@@ -18565,7 +18569,7 @@
     <episode-num system="onscreen">S01E07</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_100-cocineros-s01e07-18-cooks-survive_l_m.jpg</image>
   </programme>
-  <programme start="20261225205100 +0000" stop="20261225213900 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225204600 +0000" stop="20261225213500 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">100 cocineros</title>
     <sub-title lang="es">Los últimos catorce</sub-title>
     <category lang="es">Serie</category>
@@ -18573,7 +18577,7 @@
     <episode-num system="onscreen">S01E08</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_100-cocineros-s01e08-the-last-14_l_m.jpg</image>
   </programme>
-  <programme start="20261225213900 +0000" stop="20261225222800 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225213500 +0000" stop="20261225222200 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Crímenes de las chicas pesadas</title>
     <sub-title lang="es">La pelea de las alumnas</sub-title>
     <category lang="es">Serie</category>
@@ -18581,7 +18585,7 @@
     <episode-num system="onscreen">S01E07</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_crimenes-de-las-chicas-pesadas-s01e07-o-confronto-das-estudantes_l_m.jpg</image>
   </programme>
-  <programme start="20261225222800 +0000" stop="20261225231600 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225222200 +0000" stop="20261225231000 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Crímenes de las chicas pesadas</title>
     <sub-title lang="es">Agresividad en Minnesota</sub-title>
     <category lang="es">Serie</category>
@@ -18589,7 +18593,7 @@
     <episode-num system="onscreen">S01E08</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_crimenes-de-las-chicas-pesadas-s01e08-minnesota-vicious_l_m.jpg</image>
   </programme>
-  <programme start="20261225231600 +0000" stop="20261226000100 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225231000 +0000" stop="20261225235700 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Rescata mi restaurante</title>
     <sub-title lang="es">Nuevos roles, nuevos resultados</sub-title>
     <category lang="es">Serie</category>
@@ -18597,7 +18601,7 @@
     <episode-num system="onscreen">S16E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_rescata-mi-restaurante-s16e05-nuevos-roles-nuevos-resultados_l_m.jpg</image>
   </programme>
-  <programme start="20261226000100 +0000" stop="20261226005200 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261225235700 +0000" stop="20261226005000 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadilla en la cocina</title>
     <sub-title lang="es">Don Anuar - Una herencia difícil de soltar</sub-title>
     <category lang="es">Serie</category>
@@ -18605,7 +18609,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s01e04-don-anuar-una-herencia-dificil-de-soltar_l_m.jpg</image>
   </programme>
-  <programme start="20261226005200 +0000" stop="20261226014400 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261226005000 +0000" stop="20261226014400 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadilla en la cocina</title>
     <sub-title lang="es">Casa Santa María - Un sueño mal servido</sub-title>
     <category lang="es">Serie</category>
@@ -18621,29 +18625,29 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s01e03-el-cafe-olvidado_l_m.jpg</image>
   </programme>
-  <programme start="20261226023500 +0000" stop="20261226032600 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261226023500 +0000" stop="20261226032700 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadelo na cozinha</title>
     <title lang="en">- Taqueria la furia - Entre pleitos y tacos</title>
     <category lang="es">- Taqueria la furia - Entre pleitos y tacos</category>
     <image>https://cdn.mitvstatic.com/programs/mx_pesadelo-na-cozinha-taqueria-la-furia-entre-pleitos-y-tacos_l_m.jpg</image>
   </programme>
-  <programme start="20261226032600 +0000" stop="20261226041500 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261226032700 +0000" stop="20261226041800 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadilla en la cocina</title>
-    <sub-title lang="es">La Farfalla - El efecto mariposa</sub-title>
+    <sub-title lang="es">LA FARFALLA - El efecto mariposa</sub-title>
     <category lang="es">Serie</category>
-    <episode-num system="xmltv_ns">0.11.0/1</episode-num>
-    <episode-num system="onscreen">S01E12</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s01e12-la-farfalla-el-efecto-mariposa_l_m.jpg</image>
+    <episode-num system="xmltv_ns">0.110.0/1</episode-num>
+    <episode-num system="onscreen">S01E111</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s01e111-la-farfalla-el-efecto-mariposa_l_m.jpg</image>
   </programme>
-  <programme start="20261226041500 +0000" stop="20261226050500 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261226041800 +0000" stop="20261226050800 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadilla en la cocina</title>
-    <sub-title lang="es">Don Totopo - El chilaquil de la discordia</sub-title>
+    <sub-title lang="es">DON TOTOPO - El chilaquil de la discordia</sub-title>
     <category lang="es">Serie</category>
-    <episode-num system="xmltv_ns">0.10.0/1</episode-num>
-    <episode-num system="onscreen">S01E11</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s01e11-don-totopo-el-chilaquil-de-la-discordia_l_m.jpg</image>
+    <episode-num system="xmltv_ns">0.121.0/1</episode-num>
+    <episode-num system="onscreen">S01E122</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s01e122-don-totopo-el-chilaquil-de-la-discordia_l_m.jpg</image>
   </programme>
-  <programme start="20261226050500 +0000" stop="20261226055500 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261226050800 +0000" stop="20261226055900 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadilla en la cocina</title>
     <sub-title lang="es">La ramona de los Tuétanos - Entre tuétanos y caos</sub-title>
     <category lang="es">Serie</category>
@@ -18651,7 +18655,7 @@
     <episode-num system="onscreen">S01E13</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s01e13-la-ramona-de-los-tuetanos-entre-tuetanos-y-caos_l_m.jpg</image>
   </programme>
-  <programme start="20261226055500 +0000" stop="20261226065500 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261226055900 +0000" stop="20261226065300 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadilla en la cocina</title>
     <sub-title lang="es">The Gangster Diner - Una oportunidad que salió muy cara</sub-title>
     <category lang="es">Serie</category>
@@ -18659,7 +18663,7 @@
     <episode-num system="onscreen">S11E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_pesadilla-en-la-cocina-s11e05-the-gangster-diner-una-oportunidad-que-salio-muy-cara_l_m.jpg</image>
   </programme>
-  <programme start="20261226055900 +0000" stop="20261226065300 +0000" channel="mx#discovery-home-and-health">
+  <programme start="20261226055900 +0000" stop="20261226065900 +0000" channel="mx#discovery-home-and-health">
     <title lang="es">Pesadilla en la cocina</title>
     <sub-title lang="es">The Gangster Diner - Una oportunidad que salió muy cara</sub-title>
     <category lang="es">Serie</category>
@@ -18898,11 +18902,11 @@
   </programme>
   <programme start="20261224063800 +0000" stop="20261224072500 +0000" channel="mx#discovery-id">
     <title lang="es">Letalmente rubia</title>
-    <sub-title lang="es">La muerte de King Cobra</sub-title>
+    <sub-title lang="es">Burlesque y sangre</sub-title>
     <category lang="es">Serie</category>
-    <episode-num system="xmltv_ns">1.0.0/1</episode-num>
-    <episode-num system="onscreen">S02E01</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_letalmente-rubia-s02e01_l_m.jpg</image>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_letalmente-rubia-s02e07_l_m.jpg</image>
   </programme>
   <programme start="20261224072500 +0000" stop="20261224081200 +0000" channel="mx#discovery-id">
     <title lang="es">Letalmente rubia</title>
@@ -18937,6 +18941,7 @@
   </programme>
   <programme start="20261224104300 +0000" stop="20261224113600 +0000" channel="mx#discovery-id">
     <title lang="es">Letalmente rubia</title>
+    <sub-title lang="es">Burlesque y sangre</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">1.6.0/1</episode-num>
     <episode-num system="onscreen">S02E07</episode-num>
@@ -19198,7 +19203,7 @@
     <episode-num system="onscreen">S02E09</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_detras-de-los-crimenes-virales-s02e09-yo-lo-detendre_l_m.jpg</image>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225124800 +0000" channel="mx#discovery-id">
+  <programme start="20261225120000 +0000" stop="20261225130000 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">Catorce años</sub-title>
     <category lang="es">Serie</category>
@@ -19206,7 +19211,7 @@
     <episode-num system="onscreen">S09E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e01-catorce-anos_l_m.jpg</image>
   </programme>
-  <programme start="20261225124800 +0000" stop="20261225133700 +0000" channel="mx#discovery-id">
+  <programme start="20261225130000 +0000" stop="20261225134900 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">Últimas palabras</sub-title>
     <category lang="es">Serie</category>
@@ -19214,7 +19219,7 @@
     <episode-num system="onscreen">S09E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e02-ultimas-palabras_l_m.jpg</image>
   </programme>
-  <programme start="20261225133700 +0000" stop="20261225142600 +0000" channel="mx#discovery-id">
+  <programme start="20261225134900 +0000" stop="20261225143700 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">Nació así</sub-title>
     <category lang="es">Serie</category>
@@ -19222,7 +19227,7 @@
     <episode-num system="onscreen">S09E05</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e05-aguas-peligrosas_l_m.jpg</image>
   </programme>
-  <programme start="20261225142600 +0000" stop="20261225151500 +0000" channel="mx#discovery-id">
+  <programme start="20261225143700 +0000" stop="20261225152600 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">Una cita con el peligro</sub-title>
     <category lang="es">Serie</category>
@@ -19230,7 +19235,7 @@
     <episode-num system="onscreen">S09E13</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e13-el-momento-de-la-verdad_l_m.jpg</image>
   </programme>
-  <programme start="20261225151500 +0000" stop="20261225160400 +0000" channel="mx#discovery-id">
+  <programme start="20261225152600 +0000" stop="20261225161500 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">Aguas peligrosas</sub-title>
     <category lang="es">Serie</category>
@@ -19238,7 +19243,7 @@
     <episode-num system="onscreen">S09E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e03-nacio-asi_l_m.jpg</image>
   </programme>
-  <programme start="20261225160400 +0000" stop="20261225165300 +0000" channel="mx#discovery-id">
+  <programme start="20261225161500 +0000" stop="20261225170400 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">En la neblina</sub-title>
     <category lang="es">Serie</category>
@@ -19246,7 +19251,7 @@
     <episode-num system="onscreen">S09E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e04-una-cita-con-el-peligro_l_m.jpg</image>
   </programme>
-  <programme start="20261225165300 +0000" stop="20261225174200 +0000" channel="mx#discovery-id">
+  <programme start="20261225170400 +0000" stop="20261225175200 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">El momento de la desaparición</sub-title>
     <category lang="es">Serie</category>
@@ -19254,7 +19259,7 @@
     <episode-num system="onscreen">S09E06</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e06-en-la-neblina_l_m.jpg</image>
   </programme>
-  <programme start="20261225174200 +0000" stop="20261225182900 +0000" channel="mx#discovery-id">
+  <programme start="20261225175200 +0000" stop="20261225184000 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">La última parada</sub-title>
     <category lang="es">Serie</category>
@@ -19262,7 +19267,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s01e04-la-ultima-parada_l_m.jpg</image>
   </programme>
-  <programme start="20261225182900 +0000" stop="20261225191700 +0000" channel="mx#discovery-id">
+  <programme start="20261225184000 +0000" stop="20261225192800 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">A plena luz del día</sub-title>
     <category lang="es">Serie</category>
@@ -19270,7 +19275,7 @@
     <episode-num system="onscreen">S09E07</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e07-el-momento-de-la-desaparicion_l_m.jpg</image>
   </programme>
-  <programme start="20261225191700 +0000" stop="20261225200500 +0000" channel="mx#discovery-id">
+  <programme start="20261225192800 +0000" stop="20261225201700 +0000" channel="mx#discovery-id">
     <title lang="es">Desaparecidos</title>
     <sub-title lang="es">Cerca de casa</sub-title>
     <category lang="es">Serie</category>
@@ -19278,7 +19283,7 @@
     <episode-num system="onscreen">S09E09</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_desaparecidos-s09e09-a-plena-luz-del-dia_l_m.jpg</image>
   </programme>
-  <programme start="20261225200500 +0000" stop="20261225205400 +0000" channel="mx#discovery-id">
+  <programme start="20261225201700 +0000" stop="20261225210400 +0000" channel="mx#discovery-id">
     <title lang="es">Mujeres perdidas de Alaska</title>
     <sub-title lang="es">Las desaparecidas</sub-title>
     <category lang="es">Serie</category>
@@ -19286,7 +19291,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mujeres-perdidas-de-alaska-s01e01-las-desaparecidas-1_l_m.jpg</image>
   </programme>
-  <programme start="20261225205400 +0000" stop="20261225214300 +0000" channel="mx#discovery-id">
+  <programme start="20261225210400 +0000" stop="20261225215100 +0000" channel="mx#discovery-id">
     <title lang="es">Mujeres perdidas de Alaska</title>
     <sub-title lang="es">Cacería humana</sub-title>
     <category lang="es">Serie</category>
@@ -19294,7 +19299,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mujeres-perdidas-de-alaska-s01e02-caceria-humana-1_l_m.jpg</image>
   </programme>
-  <programme start="20261225214300 +0000" stop="20261225223100 +0000" channel="mx#discovery-id">
+  <programme start="20261225215100 +0000" stop="20261225223800 +0000" channel="mx#discovery-id">
     <title lang="es">Mujeres perdidas de Alaska</title>
     <sub-title lang="es">El silencio ha terminado</sub-title>
     <category lang="es">Serie</category>
@@ -19302,7 +19307,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_mujeres-perdidas-de-alaska-s01e03-el-silencio-ha-terminado-1_l_m.jpg</image>
   </programme>
-  <programme start="20261225223100 +0000" stop="20261225232000 +0000" channel="mx#discovery-id">
+  <programme start="20261225223800 +0000" stop="20261225232600 +0000" channel="mx#discovery-id">
     <title lang="es">El caso de Chandra Levy</title>
     <sub-title lang="es">Sexo y mentiras</sub-title>
     <category lang="es">Serie</category>
@@ -19310,7 +19315,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_el-caso-de-chandra-levy-s01e01-sexo-y-mentiras_l_m.jpg</image>
   </programme>
-  <programme start="20261225232000 +0000" stop="20261226000800 +0000" channel="mx#discovery-id">
+  <programme start="20261225232600 +0000" stop="20261226001400 +0000" channel="mx#discovery-id">
     <title lang="es">El caso de Chandra Levy</title>
     <sub-title lang="es">El depredador del parque</sub-title>
     <category lang="es">Serie</category>
@@ -19318,7 +19323,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_el-caso-de-chandra-levy-s01e02-el-depredador-del-parque_l_m.jpg</image>
   </programme>
-  <programme start="20261226000800 +0000" stop="20261226005800 +0000" channel="mx#discovery-id">
+  <programme start="20261226001400 +0000" stop="20261226010300 +0000" channel="mx#discovery-id">
     <title lang="es">El caso de Chandra Levy</title>
     <sub-title lang="es">Se llamó así mismo Phoenix</sub-title>
     <category lang="es">Serie</category>
@@ -19326,7 +19331,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_el-caso-de-chandra-levy-s01e03-se-llamo-asi-mismo-phoenix_l_m.jpg</image>
   </programme>
-  <programme start="20261226005800 +0000" stop="20261226014700 +0000" channel="mx#discovery-id">
+  <programme start="20261226010300 +0000" stop="20261226015000 +0000" channel="mx#discovery-id">
     <title lang="es">Mi relación con un asesino serial</title>
     <sub-title lang="es">Till Death Do Us Part</sub-title>
     <category lang="es">Serie</category>
@@ -19334,21 +19339,21 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/fallback_tvepisode_l_m.jpg</image>
   </programme>
-  <programme start="20261226014700 +0000" stop="20261226023600 +0000" channel="mx#discovery-id">
+  <programme start="20261226015000 +0000" stop="20261226023700 +0000" channel="mx#discovery-id">
     <title lang="es">Mi relación con un asesino serial</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/fallback_tvepisode_l_m.jpg</image>
   </programme>
-  <programme start="20261226023600 +0000" stop="20261226032400 +0000" channel="mx#discovery-id">
+  <programme start="20261226023700 +0000" stop="20261226032400 +0000" channel="mx#discovery-id">
     <title lang="es">Mi relación con un asesino serial</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/fallback_tvepisode_l_m.jpg</image>
   </programme>
-  <programme start="20261226032400 +0000" stop="20261226050200 +0000" channel="mx#discovery-id">
+  <programme start="20261226032400 +0000" stop="20261226045300 +0000" channel="mx#discovery-id">
     <title lang="es">Amor tóxico</title>
     <sub-title lang="es">La familia Haight</sub-title>
     <category lang="es">Serie</category>
@@ -19356,7 +19361,7 @@
     <episode-num system="onscreen">S02E08</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_amor-toxico-s02e08-la-familia-haight_l_m.jpg</image>
   </programme>
-  <programme start="20261226050200 +0000" stop="20261226055200 +0000" channel="mx#discovery-id">
+  <programme start="20261226045300 +0000" stop="20261226054000 +0000" channel="mx#discovery-id">
     <title lang="es">Viudo Negro: las 6 esposas de Thomas Randolph</title>
     <sub-title lang="es">Muy suertudo</sub-title>
     <category lang="es">Serie</category>
@@ -19372,7 +19377,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_viudo-negro-las-6-esposas-de-thomas-randolph-s01e02-telarana-de-esposas_l_m.jpg</image>
   </programme>
-  <programme start="20261226055200 +0000" stop="20261226065200 +0000" channel="mx#discovery-id">
+  <programme start="20261226054000 +0000" stop="20261226064000 +0000" channel="mx#discovery-id">
     <title lang="es">Viudo Negro: las 6 esposas de Thomas Randolph</title>
     <sub-title lang="es">Telaraña de esposas</sub-title>
     <category lang="es">Serie</category>
@@ -28361,10 +28366,10 @@
     <image>https://cdn.mitvstatic.com/programs/mx_noticiero_l_m.jpg</image>
   </programme>
   <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="mx#fox-sports">
-    <title lang="es">Especial lo mejor del apertura 2026</title>
+    <title lang="es">Lo mejor del Clausura 2026</title>
     <title lang="en">Análisis futbolístico</title>
     <category lang="es">Análisis futbolístico</category>
-    <image>https://cdn.mitvstatic.com/programs/mx_futbol-especial-lo-mejor-del-apertura-2026_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_futbol-lo-mejor-del-clausura-2026_l_m.jpg</image>
   </programme>
   <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="mx#fox-sports">
     <title lang="es">Asia</title>
@@ -28427,10 +28432,10 @@
     <image>https://cdn.mitvstatic.com/programs/mx_debate_l_m.jpg</image>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="mx#fox-sports">
-    <title lang="es">Especial lo mejor del apertura 2026</title>
+    <title lang="es">Lo mejor del Clausura 2026</title>
     <title lang="en">Análisis futbolístico</title>
     <category lang="es">Análisis futbolístico</category>
-    <image>https://cdn.mitvstatic.com/programs/mx_futbol-especial-lo-mejor-del-apertura-2026_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_futbol-lo-mejor-del-clausura-2026_l_m.jpg</image>
   </programme>
   <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="mx#fox-sports">
     <title lang="es">CMLL Retro</title>
@@ -28451,10 +28456,10 @@
     <image>https://cdn.mitvstatic.com/programs/mx_basquet-basket-zaragoza-vs-real-madrid-fecha-13-pabellon-principe-felipe_l_m.jpg</image>
   </programme>
   <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="mx#fox-sports">
-    <title lang="es">Especial lo mejor del apertura 2026</title>
+    <title lang="es">Lo mejor del Clausura 2026</title>
     <title lang="en">Análisis futbolístico</title>
     <category lang="es">Análisis futbolístico</category>
-    <image>https://cdn.mitvstatic.com/programs/mx_futbol-especial-lo-mejor-del-apertura-2026_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_futbol-lo-mejor-del-clausura-2026_l_m.jpg</image>
   </programme>
   <programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="mx#fox-sports">
     <title lang="es">Análisis periodístico</title>
@@ -28487,7 +28492,7 @@
     <image>https://cdn.mitvstatic.com/programs/mx_futbol-women-s-football-weekly_l_m.jpg</image>
   </programme>
   <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="mx#fox-sports">
-    <title lang="es">Longines Beijing Masters Especial Ecuestre</title>
+    <title lang="es">Beijing Masters Especial Ecuestre</title>
     <title lang="en">Longines Beijing Masters Especial Ecuestre</title>
     <category lang="es">Longines Beijing Masters Especial Ecuestre</category>
     <image>https://cdn.mitvstatic.com/programs/fallback_sport_l_m.jpg</image>
@@ -28817,10 +28822,10 @@
     <image>https://cdn.mitvstatic.com/programs/mx_basquet-europe_l_m.jpg</image>
   </programme>
   <programme start="20261225120000 +0000" stop="20261225130000 +0000" channel="mx#fox-sports-2">
-    <title lang="es">Especial lo mejor del apertura 2026</title>
+    <title lang="es">Lo mejor del Clausura 2026</title>
     <title lang="en">Análisis futbolístico</title>
     <category lang="es">Análisis futbolístico</category>
-    <image>https://cdn.mitvstatic.com/programs/mx_futbol-especial-lo-mejor-del-apertura-2026_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_futbol-lo-mejor-del-clausura-2026_l_m.jpg</image>
   </programme>
   <programme start="20261225130000 +0000" stop="20261225140000 +0000" channel="mx#fox-sports-2">
     <title lang="es">Debate</title>
@@ -28829,10 +28834,10 @@
     <image>https://cdn.mitvstatic.com/programs/mx_debate_l_m.jpg</image>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="mx#fox-sports-2">
-    <title lang="es">Especial lo mejor del apertura 2026</title>
+    <title lang="es">Lo mejor del Clausura 2026</title>
     <title lang="en">Análisis futbolístico</title>
     <category lang="es">Análisis futbolístico</category>
-    <image>https://cdn.mitvstatic.com/programs/mx_futbol-especial-lo-mejor-del-apertura-2026_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_futbol-lo-mejor-del-clausura-2026_l_m.jpg</image>
   </programme>
   <programme start="20261225150000 +0000" stop="20261225173000 +0000" channel="mx#fox-sports-2">
     <title lang="es">Utica City FC vs. Tacoma Stars</title>
@@ -30546,145 +30551,173 @@
   </programme>
   <programme start="20261225080000 +0000" stop="20261225090100 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225090100 +0000" stop="20261225100700 +0000" channel="mx#hbo-family">
+  <programme start="20261225090100 +0000" stop="20261225100000 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225100700 +0000" stop="20261225120000 +0000" channel="mx#hbo-family">
-    <title lang="es">Sing, ¡ven y canta!</title>
-    <title lang="en">Sing</title>
-    <category lang="es">Animación</category>
-    <rating><value>7.1</value></rating>
-    <image>https://cdn.mitvstatic.com/programs/mx_sing-ven-y-canta-2016-1_l_m.jpg</image>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225130300 +0000" channel="mx#hbo-family">
+  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225130300 +0000" stop="20261225140900 +0000" channel="mx#hbo-family">
+  <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225140900 +0000" stop="20261225151200 +0000" channel="mx#hbo-family">
+  <programme start="20261225120000 +0000" stop="20261225130500 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225151200 +0000" stop="20261225161800 +0000" channel="mx#hbo-family">
+  <programme start="20261225130500 +0000" stop="20261225141100 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225161800 +0000" stop="20261225172100 +0000" channel="mx#hbo-family">
+  <programme start="20261225141100 +0000" stop="20261225151600 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225172100 +0000" stop="20261225182700 +0000" channel="mx#hbo-family">
+  <programme start="20261225151600 +0000" stop="20261225162200 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225182700 +0000" stop="20261225193000 +0000" channel="mx#hbo-family">
+  <programme start="20261225162200 +0000" stop="20261225172700 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225203600 +0000" channel="mx#hbo-family">
+  <programme start="20261225172700 +0000" stop="20261225183300 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225203600 +0000" stop="20261225213900 +0000" channel="mx#hbo-family">
+  <programme start="20261225183300 +0000" stop="20261225193800 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225213900 +0000" stop="20261225224500 +0000" channel="mx#hbo-family">
+  <programme start="20261225193800 +0000" stop="20261225204400 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225224500 +0000" stop="20261225234900 +0000" channel="mx#hbo-family">
+  <programme start="20261225204400 +0000" stop="20261225214900 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225234900 +0000" stop="20261226005500 +0000" channel="mx#hbo-family">
+  <programme start="20261225214900 +0000" stop="20261225225500 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261226005500 +0000" stop="20261226015800 +0000" channel="mx#hbo-family">
+  <programme start="20261225225500 +0000" stop="20261225235900 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261226015800 +0000" stop="20261226030400 +0000" channel="mx#hbo-family">
+  <programme start="20261225235900 +0000" stop="20261226010400 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261226030400 +0000" stop="20261226040700 +0000" channel="mx#hbo-family">
+  <programme start="20261226010400 +0000" stop="20261226020800 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261226040700 +0000" stop="20261226051400 +0000" channel="mx#hbo-family">
+  <programme start="20261226020800 +0000" stop="20261226031300 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261226051400 +0000" stop="20261226061400 +0000" channel="mx#hbo-family">
+  <programme start="20261226031300 +0000" stop="20261226041700 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
+  </programme>
+  <programme start="20261226041700 +0000" stop="20261226052200 +0000" channel="mx#hbo-family">
+    <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
   <programme start="20261226052200 +0000" stop="20261226062600 +0000" channel="mx#hbo-family">
+    <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
+  </programme>
+  <programme start="20261226052200 +0000" stop="20261226062200 +0000" channel="mx#hbo-family">
     <title lang="es">Harry Potter</title>
     <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
@@ -31266,6 +31299,7 @@
   </programme>
   <programme start="20261225080000 +0000" stop="20261225090100 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
@@ -31273,68 +31307,87 @@
   </programme>
   <programme start="20261225090100 +0000" stop="20261225100800 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225100800 +0000" stop="20261225120000 +0000" channel="mx#hbo-oeste-hd">
-    <title lang="es">Supergirl</title>
-    <title lang="en">Acción</title>
-    <rating><value>5.9</value></rating>
-    <image>https://cdn.mitvstatic.com/programs/mx_supergirl-2026_l_m.jpg</image>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225130700 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225100800 +0000" stop="20261225110500 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225130700 +0000" stop="20261225141400 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225110500 +0000" stop="20261225120000 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225141400 +0000" stop="20261225152200 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225120000 +0000" stop="20261225131000 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225152200 +0000" stop="20261225163000 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225131000 +0000" stop="20261225141800 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225163000 +0000" stop="20261225173600 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225141800 +0000" stop="20261225152400 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225173600 +0000" stop="20261225184500 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225152400 +0000" stop="20261225163200 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225184500 +0000" stop="20261225195100 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225163200 +0000" stop="20261225173800 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225195100 +0000" stop="20261225210000 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225173800 +0000" stop="20261225184600 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
+  </programme>
+  <programme start="20261225184600 +0000" stop="20261225195200 +0000" channel="mx#hbo-oeste-hd">
+    <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
+  </programme>
+  <programme start="20261225195200 +0000" stop="20261225210000 +0000" channel="mx#hbo-oeste-hd">
+    <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -31342,34 +31395,39 @@
   </programme>
   <programme start="20261225210000 +0000" stop="20261225220700 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261225220700 +0000" stop="20261225231400 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225220700 +0000" stop="20261225231500 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261225231400 +0000" stop="20261226002200 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261225231500 +0000" stop="20261226002200 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e01_l_m.jpg</image>
   </programme>
-  <programme start="20261226002200 +0000" stop="20261226012900 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261226002200 +0000" stop="20261226013000 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-s01e02_l_m.jpg</image>
   </programme>
-  <programme start="20261226012900 +0000" stop="20261226023700 +0000" channel="mx#hbo-oeste-hd">
+  <programme start="20261226013000 +0000" stop="20261226023700 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
@@ -31377,6 +31435,7 @@
   </programme>
   <programme start="20261226023700 +0000" stop="20261226034500 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -31384,6 +31443,7 @@
   </programme>
   <programme start="20261226034500 +0000" stop="20261226045200 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Boy Who Lived</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
@@ -31391,6 +31451,7 @@
   </programme>
   <programme start="20261226045200 +0000" stop="20261226055200 +0000" channel="mx#hbo-oeste-hd">
     <title lang="es">Harry Potter</title>
+    <sub-title lang="es">The Sorting Hat</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -41855,7 +41916,7 @@
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.22.0/1</episode-num>
     <episode-num system="onscreen">S01E23</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s00e23-una-mujer-de-negocios_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s01e23-una-mujer-de-negocios_l_m.jpg</image>
   </programme>
   <programme start="20261224184000 +0000" stop="20261224193000 +0000" channel="mx#telemundo">
     <title lang="es">El conde: amor y honor</title>
@@ -41943,15 +42004,15 @@
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.24.0/1</episode-num>
     <episode-num system="onscreen">S01E25</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s00e25-entre-la-justicia-y-la-venganza_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s01e25-entre-la-justicia-y-la-venganza_l_m.jpg</image>
   </programme>
   <programme start="20261225035000 +0000" stop="20261225044000 +0000" channel="mx#telemundo">
     <title lang="es">El conde: amor y honor</title>
-    <sub-title lang="es">Tu aroma</sub-title>
+    <sub-title lang="es">Periodista valiente</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.25.0/1</episode-num>
     <episode-num system="onscreen">S01E26</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s00e26-tu-aroma_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s01e26-periodista-valiente_l_m.jpg</image>
   </programme>
   <programme start="20261225044000 +0000" stop="20261225053000 +0000" channel="mx#telemundo">
     <title lang="es">Caso cerrado</title>
@@ -42087,15 +42148,15 @@
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.24.0/1</episode-num>
     <episode-num system="onscreen">S01E25</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s00e25-entre-la-justicia-y-la-venganza_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s01e25-entre-la-justicia-y-la-venganza_l_m.jpg</image>
   </programme>
   <programme start="20261225184000 +0000" stop="20261225193000 +0000" channel="mx#telemundo">
     <title lang="es">El conde: amor y honor</title>
-    <sub-title lang="es">Tu aroma</sub-title>
+    <sub-title lang="es">Periodista valiente</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.25.0/1</episode-num>
     <episode-num system="onscreen">S01E26</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s00e26-tu-aroma_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_el-conde-amor-y-honor-s01e26-periodista-valiente_l_m.jpg</image>
   </programme>
   <programme start="20261225193000 +0000" stop="20261225202000 +0000" channel="mx#telemundo">
     <title lang="es">La doña</title>
@@ -46509,7 +46570,7 @@
   </programme>
   <programme start="20261224200000 +0000" stop="20261224201000 +0000" channel="mx#tve">
     <title lang="es">Mensaje de su majestad, el rey</title>
-    <sub-title lang="es">Mensaje Navidad Sm el Rey</sub-title>
+    <sub-title lang="es">Mensaje Navidad SM el Rey</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
@@ -47545,7 +47606,7 @@
     <title lang="es">Feliz Navidad</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/mx_feliz-navidad_l_m.jpg</image>
   </programme>
   <programme start="20261224214500 +0000" stop="20261225003000 +0000" channel="mx#xh-gc-canal-5-hd">
     <title lang="es">Stardust, el misterio de la estrella</title>
@@ -47983,7 +48044,13 @@
     <rating><value>6.2</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_el-ultimo-gran-heroe-1993_l_m.jpg</image>
   </programme>
-  <programme start="20261224080800 +0000" stop="20261224095500 +0000" channel="Space.ar@Mexico">
+  <programme start="20261224080800 +0000" stop="20261224080900 +0000" channel="Space.ar@Mexico">
+    <title lang="es">Ted</title>
+    <title lang="en">Comedia</title>
+    <rating><value>7.0</value></rating>
+    <image>https://cdn.mitvstatic.com/programs/mx_ted-2012_l_m.jpg</image>
+  </programme>
+  <programme start="20261224080900 +0000" stop="20261224095500 +0000" channel="Space.ar@Mexico">
     <title lang="es">Ted</title>
     <title lang="en">Comedia</title>
     <rating><value>7.0</value></rating>
@@ -49353,75 +49420,125 @@
     <episode-num system="onscreen">S01E54</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_hollywood-one-on-one-s00e54_l_m.jpg</image>
   </programme>
-  <programme start="20261224114600 +0000" stop="20261224130000 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261224114600 +0000" stop="20261224120000 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Hollywood One on One</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.60.0/1</episode-num>
     <episode-num system="onscreen">S01E61</episode-num>
     <image>https://cdn.mitvstatic.com/programs/mx_hollywood-one-on-one-s00e61_l_m.jpg</image>
   </programme>
-  <programme start="20261224130000 +0000" stop="20261224154300 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261224120000 +0000" stop="20261224121000 +0000" channel="TNTLatinAmerica.us@Mexico">
+    <title lang="es">Hollywood One on One</title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">0.53.0/1</episode-num>
+    <episode-num system="onscreen">S01E54</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_hollywood-one-on-one-s00e54_l_m.jpg</image>
+  </programme>
+  <programme start="20261224121000 +0000" stop="20261224130000 +0000" channel="TNTLatinAmerica.us@Mexico">
+    <title lang="es">Falling Skies</title>
+    <sub-title lang="es">El fantasma de la máquina</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
+    <episode-num system="onscreen">S04E01</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_falling-skies-s04e01-ghost-in-the-machine_l_m.jpg</image>
+  </programme>
+  <programme start="20261224130000 +0000" stop="20261224154600 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y la piedra filosofal</title>
     <title lang="en">Harry Potter and the Sorcerer&apos;s Stone</title>
     <category lang="es">Aventura</category>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-la-piedra-filosofal-2001_l_m.jpg</image>
   </programme>
-  <programme start="20261224154300 +0000" stop="20261224183400 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261224154600 +0000" stop="20261224183900 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y la cámara secreta</title>
     <title lang="en">Harry Potter and the Chamber of Secrets</title>
     <category lang="es">Fantasía</category>
     <rating><value>7.3</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-la-camara-secreta-2002_l_m.jpg</image>
   </programme>
-  <programme start="20261224183400 +0000" stop="20261224210100 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261224183900 +0000" stop="20261224210800 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y el prisionero de Azkaban</title>
     <title lang="en">Harry Potter and the Prisoner of Azkaban</title>
     <category lang="es">Aventura</category>
     <rating><value>7.8</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-el-prisionero-de-azkaban-2004_l_m.jpg</image>
   </programme>
-  <programme start="20261224210100 +0000" stop="20261224234700 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261224210800 +0000" stop="20261224235600 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y el cáliz de fuego</title>
     <title lang="en">Harry Potter and the Goblet of Fire</title>
     <category lang="es">Aventura</category>
     <rating><value>7.6</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-el-caliz-de-fuego-2005_l_m.jpg</image>
   </programme>
-  <programme start="20261224234700 +0000" stop="20261225021700 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261224235600 +0000" stop="20261225022600 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y la Orden del Fénix</title>
     <title lang="en">Harry Potter and the Order of the Phoenix</title>
     <category lang="es">Aventura</category>
     <rating><value>7.4</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-la-orden-del-fenix-2007_l_m.jpg</image>
   </programme>
-  <programme start="20261225021700 +0000" stop="20261225050900 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261225022600 +0000" stop="20261225052100 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y el misterio del príncipe</title>
     <title lang="en">Harry Potter and the Half-Blood Prince</title>
     <category lang="es">Aventura</category>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-el-misterio-del-principe-2009_l_m.jpg</image>
   </programme>
-  <programme start="20261225050900 +0000" stop="20261225074400 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261225052100 +0000" stop="20261225075900 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y las reliquias de la muerte - Parte 1</title>
     <title lang="en">Harry Potter and the Deathly Hallows - Part 1</title>
     <category lang="es">Aventura</category>
     <rating><value>7.7</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-las-reliquias-de-la-muerte-parte-1-2010_l_m.jpg</image>
   </programme>
-  <programme start="20261225050900 +0000" stop="20261225060900 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261225052100 +0000" stop="20261225062100 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y las reliquias de la muerte - Parte 1</title>
     <title lang="en">Harry Potter and the Deathly Hallows - Part 1</title>
     <category lang="es">Aventura</category>
     <rating><value>7.7</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-las-reliquias-de-la-muerte-parte-1-2010_l_m.jpg</image>
   </programme>
-  <programme start="20261225074400 +0000" stop="20261225095100 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261225075900 +0000" stop="20261225100500 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Harry Potter y las reliquias de la muerte - Parte 2</title>
     <title lang="en">Harry Potter and the Deathly Hallows - Part 2</title>
     <category lang="es">Aventura</category>
     <rating><value>8.1</value></rating>
     <image>https://cdn.mitvstatic.com/programs/mx_harry-potter-y-las-reliquias-de-la-muerte-parte-2-2011_l_m.jpg</image>
   </programme>
-  <programme start="20261225095100 +0000" stop="20261225121400 +0000" channel="TNTLatinAmerica.us@Mexico">
+  <programme start="20261225100500 +0000" stop="20261225114600 +0000" channel="TNTLatinAmerica.us@Mexico">
+    <title lang="es">Navidad cancelada</title>
+    <title lang="en">The Fight Before Christmas</title>
+    <category lang="es">Comedia</category>
+    <rating><value>6.3</value></rating>
+    <image>https://cdn.mitvstatic.com/programs/mx_navidad-cancelada-2021_l_m.jpg</image>
+  </programme>
+  <programme start="20261225114600 +0000" stop="20261225120000 +0000" channel="TNTLatinAmerica.us@Mexico">
+    <title lang="es">Hollywood One on One</title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">0.60.0/1</episode-num>
+    <episode-num system="onscreen">S01E61</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_hollywood-one-on-one-s00e61_l_m.jpg</image>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225120100 +0000" channel="TNTLatinAmerica.us@Mexico">
+    <title lang="es">TNT Buzz</title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">14.101.0/1</episode-num>
+    <episode-num system="onscreen">S15E102</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_tnt-buzz-s15e102_l_m.jpg</image>
+  </programme>
+  <programme start="20261225120100 +0000" stop="20261225120800 +0000" channel="TNTLatinAmerica.us@Mexico">
+    <title lang="es">TNT Buzz</title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">14.102.0/1</episode-num>
+    <episode-num system="onscreen">S15E103</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_tnt-buzz-s15e103_l_m.jpg</image>
+  </programme>
+  <programme start="20261225120800 +0000" stop="20261225121200 +0000" channel="TNTLatinAmerica.us@Mexico">
+    <title lang="es">TNT Buzz</title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">14.103.0/1</episode-num>
+    <episode-num system="onscreen">S15E104</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/mx_tnt-buzz-s15e104_l_m.jpg</image>
+  </programme>
+  <programme start="20261225121200 +0000" stop="20261225121400 +0000" channel="TNTLatinAmerica.us@Mexico">
     <title lang="es">Navidad cancelada</title>
     <title lang="en">The Fight Before Christmas</title>
     <category lang="es">Comedia</category>
@@ -52243,6 +52360,7 @@
   </programme>
   <programme start="20261224223000 +0000" stop="20261224224500 +0000" channel="XEIPNTDT.mx@SD">
     <title lang="es">Un día en... ON</title>
+    <sub-title lang="es">Misofobia</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">1.0.0/1</episode-num>
     <episode-num system="onscreen">S02E01</episode-num>
@@ -52250,6 +52368,7 @@
   </programme>
   <programme start="20261224224500 +0000" stop="20261224230000 +0000" channel="XEIPNTDT.mx@SD">
     <title lang="es">Un día en... ON</title>
+    <sub-title lang="es">Escándalo extraterrestre</sub-title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">3.0.0/1</episode-num>
     <episode-num system="onscreen">S04E01</episode-num>
