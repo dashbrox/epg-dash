@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="custom-epg" date="20261230170658 +0000">
+<tv generator-info-name="custom-epg" date="20261230234546 +0000">
   <channel id="cl#a-e-mundo">
     <display-name>A&amp;E</display-name>
   </channel>
-  <channel id="ZonaLatina.cl@SD">
-    <display-name>Zona Latina</display-name>
-    <icon src="https://i.imgur.com/lMyZZtk.png"/>
+  <channel id="cl#al-jazeera">
+    <display-name>Al Jazeera</display-name>
   </channel>
-  <channel id="WarnerChannel.us@Panregional">
-    <display-name>Warner Channel</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png"/>
+  <channel id="AMCLatinAmerica.us@SD">
+    <display-name>AMC</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"/>
   </channel>
-  <channel id="ViaX.cl@SD">
-    <display-name>Vía X</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d3/VIAX-oficial.png"/>
+  <channel id="cl#animal-planet">
+    <display-name>Animal Planet</display-name>
+  </channel>
+  <channel id="AmericaSports.ar@SD">
+    <display-name>América Sports</display-name>
+    <icon src="https://i.imgur.com/GOQ9zOI.png"/>
   </channel>
   <channel id="cl#vh1-mega-hits">
     <display-name>VH1 Mega Hits</display-name>
@@ -634,19 +636,17 @@
   <channel id="cl#animal-planet-hd">
     <display-name>Animal Planet HD</display-name>
   </channel>
-  <channel id="cl#animal-planet">
-    <display-name>Animal Planet</display-name>
+  <channel id="ZonaLatina.cl@SD">
+    <display-name>Zona Latina</display-name>
+    <icon src="https://i.imgur.com/lMyZZtk.png"/>
   </channel>
-  <channel id="AmericaSports.ar@SD">
-    <display-name>América Sports</display-name>
-    <icon src="https://i.imgur.com/GOQ9zOI.png"/>
+  <channel id="WarnerChannel.us@Panregional">
+    <display-name>Warner Channel</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png"/>
   </channel>
-  <channel id="AMCLatinAmerica.us@SD">
-    <display-name>AMC</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"/>
-  </channel>
-  <channel id="cl#al-jazeera">
-    <display-name>Al Jazeera</display-name>
+  <channel id="ViaX.cl@SD">
+    <display-name>Vía X</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d3/VIAX-oficial.png"/>
   </channel>
   <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="13C.cl@SD">
     <title lang="es">Recomiendo Chile</title>
@@ -1623,10 +1623,10 @@
     <image>https://cdn.mitvstatic.com/programs/cl_conciencia-24-7_l_m.jpg</image>
   </programme>
   <programme start="20270101020000 +0000" stop="20270101040000 +0000" channel="24Horas.cl@SD">
-    <title lang="es">Bienvenido 2027</title>
+    <title lang="es">Bienvenido 2027 - Noche especial</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_bienvenido-2027-noche-especial_l_m.jpg</image>
   </programme>
   <programme start="20270101040000 +0000" stop="20270101041500 +0000" channel="24Horas.cl@SD">
     <title lang="es">Entrevistas 24 horas</title>
@@ -2886,14 +2886,14 @@
     <rating><value>7.7</value></rating>
     <image>https://cdn.mitvstatic.com/programs/cl_hombre-en-llamas-2004_l_m.jpg</image>
   </programme>
-  <programme start="20270101055500 +0000" stop="20270101074000 +0000" channel="AMCLatinAmerica.us@SD">
+  <programme start="20270101055500 +0000" stop="20270101065500 +0000" channel="AMCLatinAmerica.us@SD">
     <title lang="es">Maestras del engaño</title>
     <title lang="en">The Hustle</title>
     <category lang="es">Comedia</category>
     <rating><value>5.4</value></rating>
     <image>https://cdn.mitvstatic.com/programs/cl_maestras-del-engano-2019_l_m.jpg</image>
   </programme>
-  <programme start="20270101055500 +0000" stop="20270101065500 +0000" channel="AMCLatinAmerica.us@SD">
+  <programme start="20270101055500 +0000" stop="20270101074000 +0000" channel="AMCLatinAmerica.us@SD">
     <title lang="es">Maestras del engaño</title>
     <title lang="en">The Hustle</title>
     <category lang="es">Comedia</category>
@@ -5685,12 +5685,18 @@
     <image>https://cdn.mitvstatic.com/programs/cl_iglesia-universal_l_m.jpg</image>
   </programme>
   <programme start="20270101032000 +0000" stop="20270101042000 +0000" channel="Canal9BioBioTelevision.cl@SD">
-    <title lang="es">Canal 9 Bio Bio</title>
-    <title lang="en">Variedades</title>
-    <category lang="es">Variedades</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <title lang="es">Umbrales</title>
+    <title lang="en">Interés general</title>
+    <category lang="es">Interés general</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_umbrales_l_m.jpg</image>
   </programme>
   <programme start="20270101042000 +0000" stop="20270101093000 +0000" channel="Canal9BioBioTelevision.cl@SD">
+    <title lang="es">Cartones publicitarios</title>
+    <title lang="en">Publicidad</title>
+    <category lang="es">Publicidad</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_cartones-publicitarios_l_m.jpg</image>
+  </programme>
+  <programme start="20270101042000 +0000" stop="20270101052000 +0000" channel="Canal9BioBioTelevision.cl@SD">
     <title lang="es">Cartones publicitarios</title>
     <title lang="en">Publicidad</title>
     <category lang="es">Publicidad</category>
@@ -15643,17 +15649,10 @@
     <category lang="es">Resúmenes en 30</category>
     <image>https://cdn.mitvstatic.com/programs/cl_deportivo-liga-acb-endesa-2026-27-barcelona-vs-real-madrid_l_m.jpg</image>
   </programme>
-  <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="CDOBasico.cl@SD">
-    <title lang="es">Liga Betclic Elite de Francia 2026-27: Lyon Villeurbanne vs. París</title>
-    <title lang="en">Resúmenes en 30</title>
-    <category lang="es">Resúmenes en 30</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_deportivo-liga-betclic-elite-de-francia-2026-27-lyon-villeurbanne-vs-paris_l_m.jpg</image>
-  </programme>
-  <programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="CDOBasico.cl@SD">
-    <title lang="es">CDO Básquetbol</title>
-    <title lang="en">CDO Básquetbol</title>
-    <category lang="es">CDO Básquetbol</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_basquet-cdo-basquetbol-1_l_m.jpg</image>
+  <programme start="20261230223000 +0000" stop="20261231003000 +0000" channel="CDOBasico.cl@SD">
+    <title lang="es">Anwandter vs. UdeC</title>
+    <category lang="es">Liga A1 Voley Piso Damas 2026</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_voley-anwandter-vs-udec_l_m.jpg</image>
   </programme>
   <programme start="20261231003000 +0000" stop="20261231023000 +0000" channel="CDOBasico.cl@SD">
     <title lang="es">Col Los Leones vs. CD Valdivia</title>
@@ -15667,17 +15666,11 @@
     <category lang="es">Hola deportes</category>
     <image>https://cdn.mitvstatic.com/programs/cl_deportivo-hola-deportes_l_m.jpg</image>
   </programme>
-  <programme start="20261231040000 +0000" stop="20261231053000 +0000" channel="CDOBasico.cl@SD">
-    <title lang="es">CDO Básquetbol</title>
-    <title lang="en">CDO Básquetbol</title>
-    <category lang="es">CDO Básquetbol</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_basquet-cdo-basquetbol-1_l_m.jpg</image>
-  </programme>
-  <programme start="20261231053000 +0000" stop="20261231063000 +0000" channel="CDOBasico.cl@SD">
-    <title lang="es">Liga Betclic Elite de Francia 2026-27: Lyon Villeurbanne vs. París</title>
-    <title lang="en">Resúmenes en 30</title>
-    <category lang="es">Resúmenes en 30</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_deportivo-liga-betclic-elite-de-francia-2026-27-lyon-villeurbanne-vs-paris_l_m.jpg</image>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="CDOBasico.cl@SD">
+    <title lang="es">Leyma Coruña vs. Baskonia</title>
+    <title lang="en">Fecha 12, Coliseum da Coruña</title>
+    <category lang="es">Fecha 12, Coliseum da Coruña</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_basquet-leyma-coruna-vs-baskonia-fecha-12-coliseum-da-coruna_l_m.jpg</image>
   </programme>
   <programme start="20261231060000 +0000" stop="20261231080000 +0000" channel="CDOBasico.cl@SD">
     <title lang="es">Metrópolis</title>
@@ -15935,23 +15928,17 @@
     <category lang="es">Resúmenes en 30</category>
     <image>https://cdn.mitvstatic.com/programs/cl_deportivo-cd-valdivia-vs-col-los-leones-liga-chery-by-cecinas-llanquihue-final-7_l_m.jpg</image>
   </programme>
-  <programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="CDOPremium.cl@SD">
-    <title lang="es">CDO Básquetbol</title>
-    <title lang="en">CDO Básquetbol</title>
-    <category lang="es">CDO Básquetbol</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_basquet-cdo-basquetbol-1_l_m.jpg</image>
+  <programme start="20261230230000 +0000" stop="20261231010000 +0000" channel="CDOPremium.cl@SD">
+    <title lang="es">CD Valdivia vs. Col Los Leones</title>
+    <title lang="en">Final 5</title>
+    <category lang="es">Final 5</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_basquet-cd-valdivia-vs-col-los-leones-final-5_l_m.jpg</image>
   </programme>
-  <programme start="20261231003000 +0000" stop="20261231023000 +0000" channel="CDOPremium.cl@SD">
+  <programme start="20261231010000 +0000" stop="20261231030000 +0000" channel="CDOPremium.cl@SD">
     <title lang="es">UCAM Murcia vs. Joventut</title>
     <title lang="en">Fecha 15, Palacio de Deportes de Murcia</title>
     <category lang="es">Fecha 15, Palacio de Deportes de Murcia</category>
     <image>https://cdn.mitvstatic.com/programs/cl_basquet-ucam-murcia-vs-joventut-fecha-15-palacio-de-deportes-de-murcia_l_m.jpg</image>
-  </programme>
-  <programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="CDOPremium.cl@SD">
-    <title lang="es">Resúmenes en 30</title>
-    <title lang="en">Resúmenes en 30</title>
-    <category lang="es">Resúmenes en 30</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_deportivo-resumenes-en-30_l_m.jpg</image>
   </programme>
   <programme start="20261231030000 +0000" stop="20261231043000 +0000" channel="CDOPremium.cl@SD">
     <title lang="es">Hola deportes</title>
@@ -17943,7 +17930,7 @@
     <episode-num system="onscreen">S05E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_wild-frank-en-mexico-s05e04_l_m.jpg</image>
   </programme>
-  <programme start="20261231055100 +0000" stop="20261231064200 +0000" channel="cl#animal-planet">
+  <programme start="20261231055100 +0000" stop="20261231065100 +0000" channel="cl#animal-planet">
     <title lang="es">Un vínculo especial</title>
     <sub-title lang="es">Un invitado salvaje</sub-title>
     <category lang="es">Serie</category>
@@ -17951,7 +17938,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_un-vinculo-especial-s01e04-un-invitado-salvaje_l_m.jpg</image>
   </programme>
-  <programme start="20261231055100 +0000" stop="20261231065100 +0000" channel="cl#animal-planet">
+  <programme start="20261231055100 +0000" stop="20261231064200 +0000" channel="cl#animal-planet">
     <title lang="es">Un vínculo especial</title>
     <sub-title lang="es">Un invitado salvaje</sub-title>
     <category lang="es">Serie</category>
@@ -27512,55 +27499,108 @@
     <category lang="es">COPEC Rally Mobil</category>
     <image>https://cdn.mitvstatic.com/programs/cl_rally-bio-bio-arauco_l_m.jpg</image>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261230103000 +0000" channel="cl#cdf-hd">
-    <title lang="es">Pelota parada</title>
-    <title lang="en">Pelota parada</title>
-    <category lang="es">Pelota parada</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_magazine-pelota-parada_l_m.jpg</image>
+  <programme start="20261230090000 +0000" stop="20261230104000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Palestino vs. Colo Colo</title>
+    <title lang="en">Final - Ida</title>
+    <category lang="es">Final - Ida</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-palestino-vs-colo-colo-final-ida-3_l_m.jpg</image>
   </programme>
-  <programme start="20261230103000 +0000" stop="20261230120000 +0000" channel="cl#cdf-hd">
-    <title lang="es">TNT Data Sports - Primera edición</title>
-    <title lang="en">TNT Data Sports - Primera edición</title>
-    <category lang="es">TNT Data Sports - Primera edición</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_deportivo-tnt-data-sports-primera-edicion_l_m.jpg</image>
+  <programme start="20261230104000 +0000" stop="20261230122000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Colo Colo vs. Palestino</title>
+    <title lang="en">Final - Vuelta</title>
+    <category lang="es">Final - Vuelta</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-colo-colo-vs-palestino-final-vuelta-4_l_m.jpg</image>
   </programme>
-  <programme start="20261230120000 +0000" stop="20261230124500 +0000" channel="cl#cdf-hd">
-    <title lang="es">Replay</title>
+  <programme start="20261230122000 +0000" stop="20261230131500 +0000" channel="cl#cdf-hd">
+    <title lang="es">Bío Bío Arauco</title>
+    <title lang="en">COPEC Rally Mobil</title>
+    <category lang="es">COPEC Rally Mobil</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_rally-bio-bio-arauco_l_m.jpg</image>
+  </programme>
+  <programme start="20261230131500 +0000" stop="20261230152500 +0000" channel="cl#cdf-hd">
+    <title lang="es">CD Valdivia vs. Colegio Los Leones</title>
+    <title lang="en">Final, Coliseo Municipal, Valdivia</title>
+    <category lang="es">Final, Coliseo Municipal, Valdivia</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_basquet-cd-valdivia-vs-colegio-los-leones-final-coliseo-municipal-valdivia_l_m.jpg</image>
+  </programme>
+  <programme start="20261230152500 +0000" stop="20261230171000 +0000" channel="cl#cdf-hd">
+    <title lang="es">U. Católica vs. Audax Italiano</title>
+    <title lang="en">Fecha 15</title>
+    <category lang="es">Fecha 15</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-u-catolica-vs-audax-italiano-fecha-15-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261230171000 +0000" stop="20261230185000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Deportes Temuco vs. U. Católica</title>
+    <title lang="en">Fecha 15</title>
+    <category lang="es">Fecha 15</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-deportes-temuco-vs-u-catolica-fecha-15-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261230185000 +0000" stop="20261230192000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Londres II</title>
+    <title lang="en">Red Bull Soapbox Race</title>
+    <category lang="es">Red Bull Soapbox Race</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_deportivo-londres-ii_l_m.jpg</image>
+  </programme>
+  <programme start="20261230192000 +0000" stop="20261230195000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Toulouse</title>
+    <title lang="en">Red Bull Soapbox Race</title>
+    <category lang="es">Red Bull Soapbox Race</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_deportivo-toulouse-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261230195000 +0000" stop="20261230221000 +0000" channel="cl#cdf-hd">
+    <title lang="es">U. Católica vs. Colo Colo</title>
+    <title lang="en">Fecha 13, Estadio San Carlos de Apoquindo</title>
+    <category lang="es">Fecha 13, Estadio San Carlos de Apoquindo</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-u-catolica-vs-colo-colo-fecha-13-estadio-san-carlos-de-apoquindo_l_m.jpg</image>
+  </programme>
+  <programme start="20261230221000 +0000" stop="20261230233000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Red Bull Batalla 5 Vidas - 7º Edición Chile 2026</title>
+    <category lang="es">Musical</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_red-bull-batalla-5-vidas-7-edicion-chile-2026_l_m.jpg</image>
+  </programme>
+  <programme start="20261230233000 +0000" stop="20261231011500 +0000" channel="cl#cdf-hd">
+    <title lang="es">U. Católica vs. Audax Italiano</title>
+    <title lang="en">Fecha 15</title>
+    <category lang="es">Fecha 15</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-u-catolica-vs-audax-italiano-fecha-15-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261231011500 +0000" stop="20261231025500 +0000" channel="cl#cdf-hd">
+    <title lang="es">Deportes Temuco vs. U. Católica</title>
+    <title lang="en">Fecha 15</title>
+    <category lang="es">Fecha 15</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-deportes-temuco-vs-u-catolica-fecha-15-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261231025500 +0000" stop="20261231032500 +0000" channel="cl#cdf-hd">
+    <title lang="es">Londres II</title>
+    <title lang="en">Red Bull Soapbox Race</title>
+    <category lang="es">Red Bull Soapbox Race</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_deportivo-londres-ii_l_m.jpg</image>
+  </programme>
+  <programme start="20261231032500 +0000" stop="20261231035500 +0000" channel="cl#cdf-hd">
+    <title lang="es">Toulouse</title>
+    <title lang="en">Red Bull Soapbox Race</title>
+    <category lang="es">Red Bull Soapbox Race</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_deportivo-toulouse-1_l_m.jpg</image>
+  </programme>
+  <programme start="20261231035500 +0000" stop="20261231045000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Bío Bío Arauco</title>
+    <title lang="en">COPEC Rally Mobil</title>
+    <category lang="es">COPEC Rally Mobil</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_rally-bio-bio-arauco_l_m.jpg</image>
+  </programme>
+  <programme start="20261231045000 +0000" stop="20261231054000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Colo-Colo</title>
     <title lang="en">Replay</title>
     <category lang="es">Replay</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-replay_l_m.jpg</image>
-  </programme>
-  <programme start="20261230124500 +0000" stop="20261230183000 +0000" channel="cl#cdf-hd">
-    <title lang="es">TNT Sports HD</title>
-    <title lang="en">TNT Sports HD</title>
-    <category lang="es">TNT Sports HD</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-tnt-sports-hd_l_m.jpg</image>
-  </programme>
-  <programme start="20261230183000 +0000" stop="20261230203000 +0000" channel="cl#cdf-hd">
-    <title lang="es">Todos somos técnicos</title>
-    <title lang="en">Todos somos técnicos</title>
-    <category lang="es">Todos somos técnicos</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-todos-somos-tecnicos_l_m.jpg</image>
-  </programme>
-  <programme start="20261230203000 +0000" stop="20261231003000 +0000" channel="cl#cdf-hd">
-    <title lang="es">TNT Sports HD</title>
-    <title lang="en">TNT Sports HD</title>
-    <category lang="es">TNT Sports HD</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-tnt-sports-hd_l_m.jpg</image>
-  </programme>
-  <programme start="20261231003000 +0000" stop="20261231023000 +0000" channel="cl#cdf-hd">
-    <title lang="es">Todos somos técnicos</title>
-    <title lang="en">Todos somos técnicos</title>
-    <category lang="es">Todos somos técnicos</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-todos-somos-tecnicos_l_m.jpg</image>
-  </programme>
-  <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="cl#cdf-hd">
-    <title lang="es">TNT Sports HD</title>
-    <title lang="en">TNT Sports HD</title>
-    <category lang="es">TNT Sports HD</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-tnt-sports-hd_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-colo-colo-2_l_m.jpg</image>
   </programme>
   <programme start="20261231054000 +0000" stop="20261231083000 +0000" channel="cl#cdf-hd">
+    <title lang="es">Maratón de Valencia</title>
+    <title lang="en">Maratón de Valencia</title>
+    <category lang="es">Maratón de Valencia</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_atletismo-maraton-de-valencia_l_m.jpg</image>
+  </programme>
+  <programme start="20261231054000 +0000" stop="20261231064000 +0000" channel="cl#cdf-hd">
     <title lang="es">Maratón de Valencia</title>
     <title lang="en">Maratón de Valencia</title>
     <category lang="es">Maratón de Valencia</category>
@@ -28863,13 +28903,19 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_k-todo-s01e03-cine-coreano_l_m.jpg</image>
   </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="cl#cnn">
+  <programme start="20270101050000 +0000" stop="20270101053000 +0000" channel="cl#cnn">
     <title lang="es">The Story Is: With Elex Michaelson</title>
     <title lang="en">Periodístico</title>
     <category lang="es">Periodístico</category>
     <image>https://cdn.mitvstatic.com/programs/cl_the-story-is-with-elex-michaelson_l_m.jpg</image>
   </programme>
   <programme start="20270101053000 +0000" stop="20270101070500 +0000" channel="cl#cnn">
+    <title lang="es">New Year&apos;s Eve Live</title>
+    <title lang="en">Especial</title>
+    <category lang="es">Especial</category>
+    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+  </programme>
+  <programme start="20270101053000 +0000" stop="20270101063000 +0000" channel="cl#cnn">
     <title lang="es">New Year&apos;s Eve Live</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
@@ -66897,7 +66943,7 @@
     <title lang="es">The 1975 - Live in England 2025</title>
     <title lang="en">Concierto</title>
     <category lang="es">Concierto</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_the-1975-live-in-england-2025_l_m.jpg</image>
   </programme>
   <programme start="20261230113000 +0000" stop="20261230130000 +0000" channel="ConcertChannel.us@SD">
     <title lang="es">Dermot Kennedy Plays Baloise Session</title>
@@ -66929,7 +66975,7 @@
     <title lang="es">The 1975 - Live in England 2025</title>
     <title lang="en">Concierto</title>
     <category lang="es">Concierto</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_the-1975-live-in-england-2025_l_m.jpg</image>
   </programme>
   <programme start="20261230193000 +0000" stop="20261230210000 +0000" channel="ConcertChannel.us@SD">
     <title lang="es">Dermot Kennedy Plays Baloise Session</title>
@@ -66961,7 +67007,7 @@
     <title lang="es">Olivia Rodrigo - Live in England 2025</title>
     <title lang="en">Concierto</title>
     <category lang="es">Concierto</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_olivia-rodrigo-live-in-england-2025_l_m.jpg</image>
   </programme>
   <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="ConcertChannel.us@SD">
     <title lang="es">AC/DC Live at the Circus Krone</title>
@@ -67002,7 +67048,7 @@
     <title lang="es">Olivia Rodrigo - Live in England 2025</title>
     <title lang="en">Concierto</title>
     <category lang="es">Concierto</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_olivia-rodrigo-live-in-england-2025_l_m.jpg</image>
   </programme>
   <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="ConcertChannel.us@SD">
     <title lang="es">AC/DC Live at the Circus Krone</title>
@@ -67035,7 +67081,7 @@
     <title lang="es">Olivia Rodrigo - Live in England 2025</title>
     <title lang="en">Concierto</title>
     <category lang="es">Concierto</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_olivia-rodrigo-live-in-england-2025_l_m.jpg</image>
   </programme>
   <programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="ConcertChannel.us@SD">
     <title lang="es">AC/DC Live at the Circus Krone</title>
@@ -67107,17 +67153,97 @@
     <category lang="es">Concierto</category>
     <image>https://cdn.mitvstatic.com/programs/cl_the-prodigy-live-in-germany_l_m.jpg</image>
   </programme>
-  <programme start="20270101120000 +0000" stop="20270101180000 +0000" channel="ConcertChannel.us@SD">
-    <title lang="es">Concert Channel</title>
-    <title lang="en">Variedades</title>
-    <category lang="es">Variedades</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_concert-channel_l_m.jpg</image>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Koko Pop</title>
+    <sub-title lang="es">The Saturdays, Ruff Diamondz, Diana Vickers</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/cl_koko-pop-s02e07_l_m.jpg</image>
   </programme>
-  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="ConcertChannel.us@SD">
-    <title lang="es">Concert Channel</title>
-    <title lang="en">Variedades</title>
-    <category lang="es">Variedades</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_concert-channel_l_m.jpg</image>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Bâtiment B.</title>
+    <title lang="en">- Sheldon</title>
+    <category lang="es">- Sheldon</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_batiment-b-sheldon_l_m.jpg</image>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Jukebox</title>
+    <sub-title lang="es">UK vs. US 00&apos;s</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/cl_jukebox-s00e02_l_m.jpg</image>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Koko Pop</title>
+    <sub-title lang="es">Example, Twenty Twenty, Diddy Dirty Money,Clare Maguire</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
+    <episode-num system="onscreen">S03E17</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/cl_koko-pop-s03e17-example-twenty-twenty-diddy-dirty-money-clare-maguire_l_m.jpg</image>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101170000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Coldplay - Live in England 2024</title>
+    <title lang="en">Concierto</title>
+    <category lang="es">Concierto</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_coldplay-live-in-england-2024_l_m.jpg</image>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Duran Duran - Live at Wembley Stadium</title>
+    <title lang="en">Concierto</title>
+    <category lang="es">Concierto</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_duran-duran-live-at-wembley-stadium-1_l_m.jpg</image>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">The Prodigy - Live in Germany</title>
+    <title lang="en">Concierto</title>
+    <category lang="es">Concierto</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_the-prodigy-live-in-germany_l_m.jpg</image>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Koko Pop</title>
+    <sub-title lang="es">The Saturdays, Ruff Diamondz, Diana Vickers</sub-title>
+    <category lang="es">Serie</category>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <image>https://cdn.mitvstatic.com/programs/cl_koko-pop-s02e07_l_m.jpg</image>
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Bâtiment B.</title>
+    <title lang="en">- Sheldon</title>
+    <category lang="es">- Sheldon</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_batiment-b-sheldon_l_m.jpg</image>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101223000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Fontaines D.C. - Live in England</title>
+    <category lang="es">Musical</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_fontaines-d-c-live-in-england_l_m.jpg</image>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270102000000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Linkin Park - Live in New York</title>
+    <title lang="en">Musical</title>
+    <image>https://cdn.mitvstatic.com/programs/cl_linkin-park-live-in-new-york-2011_l_m.jpg</image>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102023000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">The Rolling Stones - Havana Moon</title>
+    <category lang="es">Musical</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_the-rolling-stones-havana-moon_l_m.jpg</image>
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102040000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Jefferson Starship - The Definitive Concert</title>
+    <category lang="es">Documental</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_jefferson-starship-the-definitive-concert_l_m.jpg</image>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Lorde - Live in England 2025</title>
+    <category lang="es">Musical</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_lorde-live-in-england-2025_l_m.jpg</image>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="ConcertChannel.us@SD">
+    <title lang="es">Fontaines D.C. - Live in England</title>
+    <category lang="es">Musical</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_fontaines-d-c-live-in-england_l_m.jpg</image>
   </programme>
   <programme start="20261230033000 +0000" stop="20261230100000 +0000" channel="DiputadosTV.ar@SD">
     <title lang="es">Cierre</title>
@@ -67125,35 +67251,71 @@
     <category lang="es">Variedades</category>
     <image>https://cdn.mitvstatic.com/programs/cl_cierre_l_m.jpg</image>
   </programme>
-  <programme start="20261230100000 +0000" stop="20261230113000 +0000" channel="DiputadosTV.ar@SD">
+  <programme start="20261230100000 +0000" stop="20261230120000 +0000" channel="DiputadosTV.ar@SD">
     <title lang="es">CNTV Infantil: Televisión educativa</title>
     <title lang="en">Infantil</title>
     <category lang="es">Infantil</category>
     <image>https://cdn.mitvstatic.com/programs/cl_cntv-infantil-television-educativa-1_l_m.jpg</image>
   </programme>
-  <programme start="20261230113000 +0000" stop="20261230130000 +0000" channel="DiputadosTV.ar@SD">
-    <title lang="es">Comisión inv. Raciones Junaeb</title>
+  <programme start="20261230120000 +0000" stop="20261230133000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Vida en el arte</title>
+    <title lang="en">- Denise de Aguaturbia</title>
+    <category lang="es">- Denise de Aguaturbia</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_vida-en-el-arte-denise-de-aguaturbia_l_m.jpg</image>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230134000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Resumen informativo en lengua de señas</title>
+    <title lang="en">Noticiero</title>
+    <category lang="es">Noticiero</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_resumen-informativo-en-lengua-de-senas_l_m.jpg</image>
+  </programme>
+  <programme start="20261230134000 +0000" stop="20261230140000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Semana en la cámara</title>
+    <title lang="en">Periodístico</title>
+    <category lang="es">Periodístico</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_semana-en-la-camara_l_m.jpg</image>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230153000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Sesión especial de sala</title>
+    <title lang="en">- Sesión nº 109</title>
+    <category lang="es">- Sesión nº 109</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_sesion-especial-de-sala-sesion-n-109_l_m.jpg</image>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Puntos de vista</title>
     <title lang="en">Político</title>
     <category lang="es">Político</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_comision-inv-raciones-junaeb_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_puntos-de-vista_l_m.jpg</image>
   </programme>
-  <programme start="20261230130000 +0000" stop="20261230180000 +0000" channel="DiputadosTV.ar@SD">
-    <title lang="es">Sesión de sala</title>
-    <title lang="en">Político</title>
-    <category lang="es">Político</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_sesion-de-sala_l_m.jpg</image>
+  <programme start="20261230160000 +0000" stop="20261230180000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Comisión de economía</title>
+    <title lang="en">- Emisión del día 16/12/26</title>
+    <category lang="es">- Emisión del día 16/12/26</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_comision-de-economia-emision-del-dia-16-12-26_l_m.jpg</image>
   </programme>
-  <programme start="20261230180000 +0000" stop="20261230210000 +0000" channel="DiputadosTV.ar@SD">
-    <title lang="es">CDTV</title>
+  <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Mentes brillantes</title>
+    <title lang="en">- María Teresa Ruiz</title>
+    <category lang="es">- María Teresa Ruiz</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_mentes-brillantes-maria-teresa-ruiz_l_m.jpg</image>
+  </programme>
+  <programme start="20261230183000 +0000" stop="20261230210000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Sesión especial de sala</title>
+    <title lang="en">- Sesión nº 110</title>
+    <category lang="es">- Sesión nº 110</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_sesion-especial-de-sala-sesion-n-110_l_m.jpg</image>
+  </programme>
+  <programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Diálogos de inclusión</title>
     <title lang="en">Interés general</title>
     <category lang="es">Interés general</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_cdtv_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_dialogos-de-inclusion_l_m.jpg</image>
   </programme>
-  <programme start="20261230210000 +0000" stop="20261230230000 +0000" channel="DiputadosTV.ar@SD">
-    <title lang="es">Comisión de recursos hídricos</title>
-    <title lang="en">Político</title>
-    <category lang="es">Político</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_comision-de-recursos-hidricos_l_m.jpg</image>
+  <programme start="20261230213000 +0000" stop="20261230230000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Comisión de pesca</title>
+    <title lang="en">- Emisión del día 16/12/26</title>
+    <category lang="es">- Emisión del día 16/12/26</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_comision-de-pesca-emision-del-dia-16-12-26_l_m.jpg</image>
   </programme>
   <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="DiputadosTV.ar@SD">
     <title lang="es">Noticias UESTV</title>
@@ -67161,11 +67323,23 @@
     <category lang="es">Noticiero</category>
     <image>https://cdn.mitvstatic.com/programs/cl_noticias-uestv_l_m.jpg</image>
   </programme>
-  <programme start="20261231000000 +0000" stop="20261231033000 +0000" channel="DiputadosTV.ar@SD">
-    <title lang="es">CDTV</title>
-    <title lang="en">Interés general</title>
-    <category lang="es">Interés general</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_cdtv_l_m.jpg</image>
+  <programme start="20261231000000 +0000" stop="20261231013000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Comisión de vivienda</title>
+    <title lang="en">- Emisión del día 16/12/26</title>
+    <category lang="es">- Emisión del día 16/12/26</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_comision-de-vivienda-emision-del-dia-16-12-26_l_m.jpg</image>
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Puntos de vista</title>
+    <title lang="en">Político</title>
+    <category lang="es">Político</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_puntos-de-vista_l_m.jpg</image>
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231033000 +0000" channel="DiputadosTV.ar@SD">
+    <title lang="es">Comisión de cultura</title>
+    <title lang="en">- Emisión del día 21/12/26</title>
+    <category lang="es">- Emisión del día 21/12/26</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_comision-de-cultura-emision-del-dia-21-12-26_l_m.jpg</image>
   </programme>
   <programme start="20261231033000 +0000" stop="20261231100000 +0000" channel="DiputadosTV.ar@SD">
     <title lang="es">Cierre</title>
@@ -71746,9 +71920,9 @@
   </programme>
   <programme start="20261230192000 +0000" stop="20261230213000 +0000" channel="ESPN4LatinAmerica.us@South">
     <title lang="es">Newcastle Utd. vs. Nottingham Forest</title>
-    <title lang="en">Fecha 18, St. James&apos; Park</title>
-    <category lang="es">Fecha 18, St. James&apos; Park</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-newcastle-utd-vs-nottingham-forest-fecha-18-st-james-park_l_m.jpg</image>
+    <title lang="en">Fecha 18, St James&apos; Park</title>
+    <category lang="es">Fecha 18, St James&apos; Park</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-newcastle-utd-vs-nottingham-forest-fecha-18-st-james-park-1_l_m.jpg</image>
   </programme>
   <programme start="20261230213000 +0000" stop="20261230223000 +0000" channel="ESPN4LatinAmerica.us@South">
     <title lang="es">La CONMEBOL Libertadores 2026</title>
@@ -71782,15 +71956,15 @@
   </programme>
   <programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="ESPN4LatinAmerica.us@South">
     <title lang="es">Newcastle Utd. vs. Nottingham Forest</title>
-    <title lang="en">Fecha 18, St. James&apos; Park</title>
-    <category lang="es">Fecha 18, St. James&apos; Park</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-newcastle-utd-vs-nottingham-forest-fecha-18-st-james-park_l_m.jpg</image>
+    <title lang="en">Fecha 18, St James&apos; Park</title>
+    <category lang="es">Fecha 18, St James&apos; Park</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-newcastle-utd-vs-nottingham-forest-fecha-18-st-james-park-1_l_m.jpg</image>
   </programme>
   <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="ESPN4LatinAmerica.us@South">
     <title lang="es">Newcastle Utd. vs. Nottingham Forest</title>
-    <title lang="en">Fecha 18, St. James&apos; Park</title>
-    <category lang="es">Fecha 18, St. James&apos; Park</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-newcastle-utd-vs-nottingham-forest-fecha-18-st-james-park_l_m.jpg</image>
+    <title lang="en">Fecha 18, St James&apos; Park</title>
+    <category lang="es">Fecha 18, St James&apos; Park</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-newcastle-utd-vs-nottingham-forest-fecha-18-st-james-park-1_l_m.jpg</image>
   </programme>
   <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="ESPN4LatinAmerica.us@South">
     <title lang="es">Fulham vs. Arsenal</title>
@@ -71800,9 +71974,9 @@
   </programme>
   <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ESPN4LatinAmerica.us@South">
     <title lang="es">Newcastle Utd. vs. Nottingham Forest</title>
-    <title lang="en">Fecha 18, St. James&apos; Park</title>
-    <category lang="es">Fecha 18, St. James&apos; Park</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_futbol-newcastle-utd-vs-nottingham-forest-fecha-18-st-james-park_l_m.jpg</image>
+    <title lang="en">Fecha 18, St James&apos; Park</title>
+    <category lang="es">Fecha 18, St James&apos; Park</category>
+    <image>https://cdn.mitvstatic.com/programs/cl_futbol-newcastle-utd-vs-nottingham-forest-fecha-18-st-james-park-1_l_m.jpg</image>
   </programme>
   <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="ESPN4LatinAmerica.us@South">
     <title lang="es">Aston Villa vs. Liverpool</title>
@@ -79849,9 +80023,11 @@
     <image>https://cdn.mitvstatic.com/programs/cl_la-mama-del-10_l_m.jpg</image>
   </programme>
   <programme start="20261231010000 +0000" stop="20261231030000 +0000" channel="LaRed.cl@SD">
-    <title lang="es">Karma</title>
-    <title lang="en">Drama / 7.6</title>
-    <image>https://cdn.mitvstatic.com/programs/fallback_movies_l_m.jpg</image>
+    <title lang="es">La revelación</title>
+    <title lang="en">Stone</title>
+    <category lang="es">Drama</category>
+    <rating><value>5.4</value></rating>
+    <image>https://cdn.mitvstatic.com/programs/cl_la-revelacion-2010_l_m.jpg</image>
   </programme>
   <programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="LaRed.cl@SD">
     <title lang="es">Pare de sufrir</title>
@@ -80093,7 +80269,7 @@
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.590.0/1</episode-num>
     <episode-num system="onscreen">S01E591</episode-num>
-    <image>https://cdn.mitvstatic.com/programs/fallback_tvepisode_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_especial-inmaculado-corazon-s00e591_l_m.jpg</image>
   </programme>
   <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="MariaVision.mx@SD">
     <title lang="es">Santa misa</title>
@@ -80540,7 +80716,7 @@
     <title lang="es">Previa Año Nuevo</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_previa-ano-nuevo_l_m.jpg</image>
   </programme>
   <programme start="20261231230000 +0000" stop="20270101004500 +0000" channel="Mega.cl@SD">
     <title lang="es">Meganoticias Prime</title>
@@ -80555,10 +80731,10 @@
     <image>https://cdn.mitvstatic.com/programs/cl_el-tiempo_l_m.jpg</image>
   </programme>
   <programme start="20270101005000 +0000" stop="20270101043000 +0000" channel="Mega.cl@SD">
-    <title lang="es">Año Nuevo Torre Entel 2026</title>
+    <title lang="es">Año Nuevo Torre Entel 2027</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
-    <image>https://cdn.mitvstatic.com/programs/cl_ano-nuevo-torre-entel-2026_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/cl_ano-nuevo-torre-entel-2027_l_m.jpg</image>
   </programme>
   <programme start="20270101043000 +0000" stop="20270101100000 +0000" channel="Mega.cl@SD">
     <title lang="es">Meganoticias ahora</title>
@@ -89391,14 +89567,14 @@
     <episode-num system="onscreen">S04E202</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_not-news-s04e202_l_m.jpg</image>
   </programme>
-  <programme start="20270101053000 +0000" stop="20270101070000 +0000" channel="ViaX.cl@SD">
+  <programme start="20270101053000 +0000" stop="20270101063000 +0000" channel="ViaX.cl@SD">
     <title lang="es">Cadena Nacional</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.200.0/1</episode-num>
     <episode-num system="onscreen">S01E201</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_cadena-nacional-s01e201_l_m.jpg</image>
   </programme>
-  <programme start="20270101053000 +0000" stop="20270101063000 +0000" channel="ViaX.cl@SD">
+  <programme start="20270101053000 +0000" stop="20270101070000 +0000" channel="ViaX.cl@SD">
     <title lang="es">Cadena Nacional</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">0.200.0/1</episode-num>
@@ -90079,7 +90255,7 @@
     <episode-num system="onscreen">S04E06</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_dos-hombres-y-medio-s04e06-disculpas-por-la-frivolidad_l_m.jpg</image>
   </programme>
-  <programme start="20270101055300 +0000" stop="20270101061500 +0000" channel="WarnerChannel.us@Panregional">
+  <programme start="20270101055300 +0000" stop="20270101065300 +0000" channel="WarnerChannel.us@Panregional">
     <title lang="es">Dos hombres y medio</title>
     <sub-title lang="es">Repetidos golpes en una cabeza sin formar</sub-title>
     <category lang="es">Serie</category>
@@ -90087,7 +90263,7 @@
     <episode-num system="onscreen">S04E07</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_dos-hombres-y-medio-s04e07-repetidos-golpes-en-una-cabeza-sin-formar_l_m.jpg</image>
   </programme>
-  <programme start="20270101055300 +0000" stop="20270101065300 +0000" channel="WarnerChannel.us@Panregional">
+  <programme start="20270101055300 +0000" stop="20270101061500 +0000" channel="WarnerChannel.us@Panregional">
     <title lang="es">Dos hombres y medio</title>
     <sub-title lang="es">Repetidos golpes en una cabeza sin formar</sub-title>
     <category lang="es">Serie</category>
@@ -90593,14 +90769,14 @@
     <episode-num system="onscreen">S01E209</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_encantadas-s01e209_l_m.jpg</image>
   </programme>
-  <programme start="20270101053000 +0000" stop="20270101073000 +0000" channel="ZonaLatina.cl@SD">
+  <programme start="20270101053000 +0000" stop="20270101063000 +0000" channel="ZonaLatina.cl@SD">
     <title lang="es">Zona de estrellas</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">15.208.0/1</episode-num>
     <episode-num system="onscreen">S16E209</episode-num>
     <image>https://cdn.mitvstatic.com/programs/cl_zona-de-estrellas-s16e209_l_m.jpg</image>
   </programme>
-  <programme start="20270101053000 +0000" stop="20270101063000 +0000" channel="ZonaLatina.cl@SD">
+  <programme start="20270101053000 +0000" stop="20270101073000 +0000" channel="ZonaLatina.cl@SD">
     <title lang="es">Zona de estrellas</title>
     <category lang="es">Serie</category>
     <episode-num system="xmltv_ns">15.208.0/1</episode-num>
