@@ -1,19 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="custom-epg" date="20261231172342 +0000">
+<tv generator-info-name="custom-epg" date="20261231234630 +0000">
   <channel id="pe#a-e-mundo">
     <display-name>A&amp;E</display-name>
   </channel>
-  <channel id="pe#amc">
-    <display-name>AMC</display-name>
+  <channel id="WillaxTV.pe@SD">
+    <display-name>Willax</display-name>
+    <icon src="https://i.imgur.com/bZnDDPH.png"/>
   </channel>
-  <channel id="pe#america-sports">
-    <display-name>América Sports</display-name>
+  <channel id="pe#warner">
+    <display-name>Warner Channel</display-name>
   </channel>
-  <channel id="pe#animal-planet">
-    <display-name>Animal Planet</display-name>
-  </channel>
-  <channel id="pe#america-television">
-    <display-name>América Televisión</display-name>
+  <channel id="pe#ve-plus-tv">
+    <display-name>Ve Plus TV</display-name>
   </channel>
   <channel id="pe#universal-channel">
     <display-name>Universal TV</display-name>
@@ -352,15 +350,17 @@
     <display-name>ATV</display-name>
     <icon src="https://i.imgur.com/eUzYZfg.png"/>
   </channel>
-  <channel id="WillaxTV.pe@SD">
-    <display-name>Willax</display-name>
-    <icon src="https://i.imgur.com/bZnDDPH.png"/>
+  <channel id="pe#animal-planet">
+    <display-name>Animal Planet</display-name>
   </channel>
-  <channel id="pe#warner">
-    <display-name>Warner Channel</display-name>
+  <channel id="pe#america-television">
+    <display-name>América Televisión</display-name>
   </channel>
-  <channel id="pe#ve-plus-tv">
-    <display-name>Ve Plus TV</display-name>
+  <channel id="pe#america-sports">
+    <display-name>América Sports</display-name>
+  </channel>
+  <channel id="pe#amc">
+    <display-name>AMC</display-name>
   </channel>
   <programme start="20261231060000 +0000" stop="20261231090000 +0000" channel="ATV.pe@SD">
     <title lang="es">Los hombres de Paco</title>
@@ -1197,10 +1197,10 @@
     <image>https://cdn.mitvstatic.com/programs/pe_tropimix_l_m.jpg</image>
   </programme>
   <programme start="20270101110000 +0000" stop="20270101130000 +0000" channel="ATVSur.pe@SD">
-    <title lang="es">Premios Platino Xcaret</title>
+    <title lang="es">XIII Edicion Premios Platino</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
-    <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
+    <image>https://cdn.mitvstatic.com/programs/pe_xiii-edicion-premios-platino_l_m.jpg</image>
   </programme>
   <programme start="20270101130000 +0000" stop="20270101150000 +0000" channel="ATVSur.pe@SD">
     <title lang="es">Premios Monitor Latino</title>
@@ -2539,11 +2539,17 @@
     <category lang="es">Interés general</category>
     <image>https://cdn.mitvstatic.com/programs/pe_programacion-comercial_l_m.jpg</image>
   </programme>
-  <programme start="20270101060000 +0000" stop="20270101083000 +0000" channel="CitytvBogota.co@SD">
-    <title lang="es">Bravissimo</title>
-    <title lang="en">Entretenimientos</title>
-    <category lang="es">Entretenimientos</category>
-    <image>https://cdn.mitvstatic.com/programs/pe_bravissimo_l_m.jpg</image>
+  <programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="CitytvBogota.co@SD">
+    <title lang="es">Programación comercial</title>
+    <title lang="en">Interés general</title>
+    <category lang="es">Interés general</category>
+    <image>https://cdn.mitvstatic.com/programs/pe_programacion-comercial_l_m.jpg</image>
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101083000 +0000" channel="CitytvBogota.co@SD">
+    <title lang="es">Arriba Bogotá</title>
+    <title lang="en">Noticiero</title>
+    <category lang="es">Noticiero</category>
+    <image>https://cdn.mitvstatic.com/programs/pe_arriba-bogota_l_m.jpg</image>
   </programme>
   <programme start="20270101083000 +0000" stop="20270101100000 +0000" channel="CitytvBogota.co@SD">
     <title lang="es">Fuera del aire</title>
@@ -3183,10 +3189,16 @@
     <category lang="es">Drama</category>
     <image>https://cdn.mitvstatic.com/programs/pe_revenge_l_m.jpg</image>
   </programme>
-  <programme start="20261231230000 +0000" stop="20270101020000 +0000" channel="LaTele.pe@SD">
+  <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="LaTele.pe@SD">
     <title lang="es">Érase una vez</title>
     <category lang="es">Aventura</category>
     <image>https://cdn.mitvstatic.com/programs/pe_erase-una-vez_l_m.jpg</image>
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="LaTele.pe@SD">
+    <title lang="es">Violetta</title>
+    <title lang="en">Infantil</title>
+    <category lang="es">Infantil</category>
+    <image>https://cdn.mitvstatic.com/programs/pe_violetta_l_m.jpg</image>
   </programme>
   <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="LaTele.pe@SD">
     <title lang="es">Los misterios de Laura</title>
@@ -3676,13 +3688,13 @@
     <image>https://cdn.mitvstatic.com/programs/pe_yo-soy_l_m.jpg</image>
   </programme>
   <programme start="20270101042000 +0000" stop="20270101070000 +0000" channel="Latina.pe@SD">
-    <title lang="es">Fiesta de Año Nuevo 2027</title>
+    <title lang="es">Fiesta de Fin de Año</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
     <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
   </programme>
   <programme start="20270101042000 +0000" stop="20270101052000 +0000" channel="Latina.pe@SD">
-    <title lang="es">Fiesta de Año Nuevo 2027</title>
+    <title lang="es">Fiesta de Fin de Año</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
     <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
@@ -3711,8 +3723,9 @@
   </programme>
   <programme start="20270101100000 +0000" stop="20270101114500 +0000" channel="Latina.pe@SD">
     <title lang="es">La familia Monster</title>
-    <title lang="en">Película</title>
-    <image>https://cdn.mitvstatic.com/programs/fallback_movies_l_m.jpg</image>
+    <title lang="en">Happy Family</title>
+    <category lang="es">Animación</category>
+    <image>https://cdn.mitvstatic.com/programs/pe_la-familia-monster-2017_l_m.jpg</image>
   </programme>
   <programme start="20270101114500 +0000" stop="20270101131500 +0000" channel="Latina.pe@SD">
     <title lang="es">Astro Boy</title>
@@ -3740,7 +3753,7 @@
     <image>https://cdn.mitvstatic.com/programs/pe_dr-dolittle-4-perro-presidencial-2008_l_m.jpg</image>
   </programme>
   <programme start="20270101173000 +0000" stop="20270101201500 +0000" channel="Latina.pe@SD">
-    <title lang="es">Fiesta de Año Nuevo 2027</title>
+    <title lang="es">Fiesta de Fin de Año</title>
     <title lang="en">Especial</title>
     <category lang="es">Especial</category>
     <image>https://cdn.mitvstatic.com/programs/fallback_other_l_m.jpg</image>
@@ -3754,8 +3767,9 @@
   </programme>
   <programme start="20270101220000 +0000" stop="20270101233000 +0000" channel="Latina.pe@SD">
     <title lang="es">Los tres chiflados</title>
-    <title lang="en">Comedia</title>
-    <image>https://cdn.mitvstatic.com/programs/pe_los-tres-chiflados_l_m.jpg</image>
+    <title lang="en">The Three Stooges</title>
+    <category lang="es">Comedia</category>
+    <image>https://cdn.mitvstatic.com/programs/pe_los-tres-chiflados-2012_l_m.jpg</image>
   </programme>
   <programme start="20270101233000 +0000" stop="20270102010000 +0000" channel="Latina.pe@SD">
     <title lang="es">Los pingüinos de Madagascar</title>
@@ -5925,14 +5939,14 @@
     <rating><value>7.7</value></rating>
     <image>https://cdn.mitvstatic.com/programs/pe_hombre-en-llamas-2004_l_m.jpg</image>
   </programme>
-  <programme start="20270101055500 +0000" stop="20270101065500 +0000" channel="pe#amc">
+  <programme start="20270101055500 +0000" stop="20270101074000 +0000" channel="pe#amc">
     <title lang="es">Maestras del engaño</title>
     <title lang="en">The Hustle</title>
     <category lang="es">Comedia</category>
     <rating><value>5.4</value></rating>
     <image>https://cdn.mitvstatic.com/programs/pe_maestras-del-engano-2019_l_m.jpg</image>
   </programme>
-  <programme start="20270101055500 +0000" stop="20270101074000 +0000" channel="pe#amc">
+  <programme start="20270101055500 +0000" stop="20270101065500 +0000" channel="pe#amc">
     <title lang="es">Maestras del engaño</title>
     <title lang="en">The Hustle</title>
     <category lang="es">Comedia</category>
@@ -7476,7 +7490,7 @@
     <episode-num system="onscreen">S01E09</episode-num>
     <image>https://cdn.mitvstatic.com/programs/pe_el-ultimo-de-su-especie-s01e09-el-lobo-de-tasmania_l_m.jpg</image>
   </programme>
-  <programme start="20270101055800 +0000" stop="20270101065800 +0000" channel="pe#animal-planet">
+  <programme start="20270101055800 +0000" stop="20270101064700 +0000" channel="pe#animal-planet">
     <title lang="es">El acuario</title>
     <sub-title lang="es">Expedición tiburones ballena</sub-title>
     <category lang="es">Serie</category>
@@ -7484,7 +7498,7 @@
     <episode-num system="onscreen">S02E09</episode-num>
     <image>https://cdn.mitvstatic.com/programs/pe_el-acuario-s02e09-expedicion-tiburones-ballena_l_m.jpg</image>
   </programme>
-  <programme start="20270101055800 +0000" stop="20270101064700 +0000" channel="pe#animal-planet">
+  <programme start="20270101055800 +0000" stop="20270101065800 +0000" channel="pe#animal-planet">
     <title lang="es">El acuario</title>
     <sub-title lang="es">Expedición tiburones ballena</sub-title>
     <category lang="es">Serie</category>
@@ -52285,7 +52299,7 @@
     <episode-num system="onscreen">S06E03</episode-num>
     <image>https://cdn.mitvstatic.com/programs/pe_policias-de-chicago-s06e03-chicos-malos_l_m.jpg</image>
   </programme>
-  <programme start="20270101052000 +0000" stop="20270101062000 +0000" channel="pe#universal-channel">
+  <programme start="20270101052000 +0000" stop="20270101061000 +0000" channel="pe#universal-channel">
     <title lang="es">Policías de Chicago</title>
     <sub-title lang="es">Viaja conmigo</sub-title>
     <category lang="es">Serie</category>
@@ -52293,7 +52307,7 @@
     <episode-num system="onscreen">S06E04</episode-num>
     <image>https://cdn.mitvstatic.com/programs/pe_policias-de-chicago-s06e04-viaja-conmigo_l_m.jpg</image>
   </programme>
-  <programme start="20270101052000 +0000" stop="20270101061000 +0000" channel="pe#universal-channel">
+  <programme start="20270101052000 +0000" stop="20270101062000 +0000" channel="pe#universal-channel">
     <title lang="es">Policías de Chicago</title>
     <sub-title lang="es">Viaja conmigo</sub-title>
     <category lang="es">Serie</category>
@@ -54125,7 +54139,7 @@
     <rating><value>6.8</value></rating>
     <image>https://cdn.mitvstatic.com/programs/pe_como-si-fuera-la-primera-vez-2004_l_m.jpg</image>
   </programme>
-  <programme start="20270102054300 +0000" stop="20270102064300 +0000" channel="pe#warner">
+  <programme start="20270102054300 +0000" stop="20270102060400 +0000" channel="pe#warner">
     <title lang="es">The Big Bang Theory</title>
     <sub-title lang="es">La miniaturización militar</sub-title>
     <category lang="es">Serie</category>
@@ -54133,7 +54147,7 @@
     <episode-num system="onscreen">S10E02</episode-num>
     <image>https://cdn.mitvstatic.com/programs/pe_the-big-bang-theory-s10e02-the-military-miniaturization_l_m.jpg</image>
   </programme>
-  <programme start="20270102054300 +0000" stop="20270102060400 +0000" channel="pe#warner">
+  <programme start="20270102054300 +0000" stop="20270102064300 +0000" channel="pe#warner">
     <title lang="es">The Big Bang Theory</title>
     <sub-title lang="es">La miniaturización militar</sub-title>
     <category lang="es">Serie</category>
